@@ -1,7 +1,7 @@
 {
  "backfill_date": "2026-08-16",
  "last_digest": "2026-11-23",
- "last_run": "2026-11-27T21:53:05.440042+00:00",
+ "last_run": "2026-11-28T20:49:49.848526+00:00",
  "profile_hash": "f01f3e2ff8231e1303801c524d67178454951acca6ac7eae3b40862a70f544f1",
  "venues": {
   "-Agora/COVID-19": {
@@ -313,12 +313,13 @@
     }
    ],
    "issue": null,
+   "prestige": 1,
    "reminded": [],
    "subtitle": "STEPS",
    "title": "Systems That Keep Changing: Trust, Provenance, and Safety in Autonomous Science",
-   "verdict": null,
+   "verdict": "adjacent",
    "website": "https://okotevska.github.io/aaai27-bridge/",
-   "why": ""
+   "why": "Trust/provenance/safety of autonomous-science systems is 'safe/trustworthy X' for an applied agents-for-science domain, which the profile keeps adjacent rather than core."
   },
   "AAAI.org/2027/Bridge/StreamingCL": {
    "archived": false,
@@ -407,7 +408,7 @@
    "why": "Applications track co-located with AAAI, not the AAAI main track."
   },
   "AAAI.org/2027/Workshop/A2NetOps": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-16",
    "invitations": [
     {
@@ -575,7 +576,7 @@
    "why": "Applied agents-for-software-engineering workshop \u2014 agents are the setting, not agent evaluation/oversight/interpretability, which the profile marks adjacent."
   },
   "AAAI.org/2027/Workshop/Agentic_Labs": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-16",
    "invitations": [
     {
@@ -788,7 +789,7 @@
    "why": "Applied agents-for-mobility-services workshop \u2014 agents are the setting, not evaluation/oversight of agent behavior."
   },
   "AAAI.org/2027/Workshop/LAUT": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-21",
    "invitations": [
     {
@@ -812,7 +813,7 @@
    "why": "AAAI workshop on adversarial threats to and security of LLM agents themselves \u2014 hits the safety/red-teaming-of-AI-systems and agent-reliability core bullets."
   },
   "AAAI.org/2027/Workshop/LoyalAgents": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-16",
    "invitations": [
     {
@@ -904,8 +905,8 @@
    "invitations": [
     {
      "cdate": 1791374340000,
-     "duedate": 1795867140000,
-     "expdate": 1795868940000,
+     "duedate": 1797681540000,
+     "expdate": 1797683340000,
      "id": "AAAI.org/2027/Workshop/MultiRobust/-/Submission",
      "kind": "Submission"
     }
@@ -1125,7 +1126,9 @@
    ],
    "issue": 142,
    "prestige": 1,
-   "reminded": [],
+   "reminded": [
+    "T-7"
+   ],
    "subtitle": "ToM4AI 2027",
    "title": "Third Theory of Mind in AI",
    "verdict": "core",
@@ -4852,7 +4855,7 @@
    "why": "Tutorial-proposal track of an IEEE multimedia conference \u2014 tutorials and multimedia/vision ML are explicitly adjacent, hitting no core bullet."
   },
   "IEEE.org/ICME/2027/Workshop_Proposals": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-23",
    "invitations": [
     {
@@ -9861,7 +9864,7 @@
    "why": "Data analysis and smart applications for cyber-physical systems \u2014 peripheral applied-ML venue, adjacent on the tie-break."
   },
   "SEPLN.org/2027/78_March": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-06",
    "invitations": [
     {
@@ -10326,7 +10329,7 @@
    "why": "Low-resource speech/language conference \u2014 multilingual/speech NLP is adjacent, no core bullet hit."
   },
   "SPELLL.org/2027/Workshop_Proposals": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-19",
    "invitations": [
     {
@@ -10359,12 +10362,13 @@
     }
    ],
    "issue": null,
+   "prestige": 2,
    "reminded": [],
    "subtitle": "SPP 2027",
    "title": "2027 Society for Philosophy and Psychology",
-   "verdict": null,
+   "verdict": "no",
    "website": "https://www.socphilpsych.org",
-   "why": ""
+   "why": "Philosophy-and-psychology society conference with no ML-methods angle, matching the excluded pure philosophy/psycholinguistics bucket."
   },
   "SRVS/2026/Workshop": {
    "archived": true,
@@ -10582,8 +10586,8 @@
    "invitations": [
     {
      "cdate": 1788764400000,
-     "duedate": 1795863540000,
-     "expdate": 1795865340000,
+     "duedate": 1796122740000,
+     "expdate": 1796124540000,
      "id": "UCCTS/2027/Conference/-/Submission",
      "kind": "Submission"
     }
@@ -12423,8 +12427,8 @@
    "invitations": [
     {
      "cdate": 1793440800000,
-     "duedate": 1796126400000,
-     "expdate": 1796128200000,
+     "duedate": 1796731200000,
+     "expdate": 1796733000000,
      "id": "coling-iccl.org/COLING/2027/Industry_Track/-/Submission",
      "kind": "Submission"
     }
@@ -12472,12 +12476,13 @@
     }
    ],
    "issue": null,
+   "prestige": 2,
    "reminded": [],
    "subtitle": "AIGCTrustDetect 2027",
    "title": "The 1st Workshop on AI-Generated Content Detection and Trustworthy Governance",
-   "verdict": null,
+   "verdict": "adjacent",
    "website": "https://nlp2ct.github.io/COLING-2027-Workshop-AIGCTrustDetect/",
-   "why": ""
+   "why": "AI-generated-content detection and governance is an applied trust/misuse-detection NLP topic, not alignment, interpretability, or evaluation of the AI systems themselves."
   },
   "coling-iccl.org/COLING/2027/Workshop/BilingLM": {
    "archived": false,
@@ -12520,6 +12525,27 @@
    "verdict": "adjacent",
    "website": "https://bilinglm.github.io/",
    "why": "ARR-commitment track of BilingLM \u2014 same multilingual-LM topic, same adjacent verdict as the workshop."
+  },
+  "coling-iccl.org/COLING/2027/Workshop/CMCL_ARR_Commitment": {
+   "archived": false,
+   "first_seen": "2026-11-28",
+   "invitations": [
+    {
+     "cdate": 1795820400000,
+     "duedate": 1800100800000,
+     "expdate": 1800102600000,
+     "id": "coling-iccl.org/COLING/2027/Workshop/CMCL_ARR_Commitment/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "COLING 2027 Workshop CMCL ARR Commitment",
+   "title": "COLING 2027 Workshop on Cognitive Modeling and Computational Linguistics ARR Commitment",
+   "verdict": "no",
+   "website": "https://sites.google.com/view/cmclworkshop",
+   "why": "ARR-commitment track of CMCL, whose topic is cognitive modeling/psycholinguistics of human language processing \u2014 an excluded pure-psycholinguistics area."
   },
   "coling-iccl.org/COLING/2027/Workshop/CRAFT": {
    "archived": false,
@@ -12617,13 +12643,14 @@
      "kind": "Submission"
     }
    ],
-   "issue": null,
+   "issue": 157,
+   "prestige": 2,
    "reminded": [],
    "subtitle": "SLT-Eval 2027",
    "title": "1st Speech and Language Technologies Evaluation Workshop",
-   "verdict": null,
+   "verdict": "core",
    "website": "https://slteval.github.io/",
-   "why": ""
+   "why": "The workshop's own topic is evaluation of speech and language AI systems, hitting the evaluation-of-AI-systems-themselves core bullet at a reputable host (COLING)."
   },
   "coling-iccl.org/COLING/2027/Workshop/UserPlural": {
    "archived": false,
@@ -12722,12 +12749,13 @@
     }
    ],
    "issue": null,
+   "prestige": 3,
    "reminded": [],
    "subtitle": "CRV 2027",
    "title": "24th Conference on Robots and Vision",
-   "verdict": null,
+   "verdict": "adjacent",
    "website": "https://www.computerrobotvision.org/",
-   "why": ""
+   "why": "Regional robotics-and-vision conference, which the profile lists as adjacent via the robotics/vision and regional-conference buckets."
   },
   "controlsociety.org/ICC/2027/Workshop/RAS": {
    "archived": false,
