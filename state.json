@@ -1,7 +1,7 @@
 {
  "backfill_date": "2026-08-16",
  "last_digest": "2026-11-23",
- "last_run": "2026-11-28T20:49:49.848526+00:00",
+ "last_run": "2026-11-29T21:13:17.990083+00:00",
  "profile_hash": "f01f3e2ff8231e1303801c524d67178454951acca6ac7eae3b40862a70f544f1",
  "venues": {
   "-Agora/COVID-19": {
@@ -2607,6 +2607,27 @@
    "verdict": "adjacent",
    "website": "https://www.analytical-connectionism.net/",
    "why": "Summer school on analytical theory of neural networks \u2014 science-of-deep-learning training program, and schools/tutorials are adjacent by rule, not a core interpretability paper venue."
+  },
+  "AusCI/2027/Workshop": {
+   "archived": false,
+   "first_seen": "2026-11-29",
+   "invitations": [
+    {
+     "cdate": 1795957200000,
+     "duedate": 1799585940000,
+     "expdate": 1799587740000,
+     "id": "AusCI/2027/Workshop/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "AusCI Workshop 2027",
+   "title": "Australian Computational Imaging Workshop 2027",
+   "verdict": "no",
+   "website": "https://ciworkshop.au/",
+   "why": "Regional computational-imaging workshop; imaging/signal processing outside his ML/NLP fields."
   },
   "BCGL/2026/Conference": {
    "archived": true,
@@ -6122,8 +6143,8 @@
    "invitations": [
     {
      "cdate": 1792591476100,
-     "duedate": 1795903140000,
-     "expdate": 1795904940000,
+     "duedate": 1796075940000,
+     "expdate": 1796077740000,
      "id": "ISCOL/2026/Seminar/-/Submission",
      "kind": "Submission"
     }
@@ -11519,6 +11540,27 @@
    "website": "https://naacl27-srw.github.io/",
    "why": "Student research workshop, which the profile explicitly lists as adjacent regardless of host."
   },
+  "aclweb.org/NAACL/2027/Workshop/BLP": {
+   "archived": false,
+   "first_seen": "2026-11-29",
+   "invitations": [
+    {
+     "cdate": 1795986000000,
+     "duedate": 1802779200000,
+     "expdate": 1802781000000,
+     "id": "aclweb.org/NAACL/2027/Workshop/BLP/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "BLP 2027",
+   "title": "Third Workshop on Bangla Language Processing",
+   "verdict": "adjacent",
+   "website": "https://blp-workshop.github.io",
+   "why": "Language-specific (Bangla) NLP workshop at NAACL \u2014 multilingual/low-resource NLP is adjacent, not a core topic."
+  },
   "aclweb.org/NAACL/2027/Workshop/CHum": {
    "archived": false,
    "first_seen": "2026-11-24",
@@ -12588,6 +12630,48 @@
    "verdict": "no",
    "website": "https://fata-workshop.github.io/#about",
    "why": "Community-based, socially aware NLP \u2014 the social-NLP cluster the profile calibrates as no (Gender Bias in NLP example)."
+  },
+  "coling-iccl.org/COLING/2027/Workshop/FLoRes": {
+   "archived": false,
+   "first_seen": "2026-11-29",
+   "invitations": [
+    {
+     "cdate": 1795953600000,
+     "duedate": 1800446400000,
+     "expdate": 1800448200000,
+     "id": "coling-iccl.org/COLING/2027/Workshop/FLoRes/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "FLoRes 2027",
+   "title": "The First Workshop on Efficient NLP for Low-Resource Languages",
+   "verdict": "adjacent",
+   "website": "https://flores-workshop.github.io/",
+   "why": "Direct-submission track of an efficient-NLP-for-low-resource-languages workshop \u2014 multilingual/efficiency topic, not a core bullet."
+  },
+  "coling-iccl.org/COLING/2027/Workshop/FLoRes_ARR_Commitment": {
+   "archived": false,
+   "first_seen": "2026-11-29",
+   "invitations": [
+    {
+     "cdate": 1795953600000,
+     "duedate": 1800014400000,
+     "expdate": 1800016200000,
+     "id": "coling-iccl.org/COLING/2027/Workshop/FLoRes_ARR_Commitment/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "FLoRes 2027",
+   "title": "The First Workshop on Efficient NLP for Low-Resource Languages",
+   "verdict": "adjacent",
+   "website": "https://flores-workshop.github.io/",
+   "why": "ARR-commitment track of the same low-resource efficient-NLP workshop, so it gets the workshop's adjacent verdict."
   },
   "coling-iccl.org/COLING/2027/Workshop/LoResMT": {
    "archived": false,
