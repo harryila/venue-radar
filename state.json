@@ -1,7 +1,7 @@
 {
  "backfill_date": "2026-08-16",
- "last_digest": "2026-11-23",
- "last_run": "2026-11-29T21:13:17.990083+00:00",
+ "last_digest": "2026-11-30",
+ "last_run": "2026-12-01T03:43:14.374241+00:00",
  "profile_hash": "f01f3e2ff8231e1303801c524d67178454951acca6ac7eae3b40862a70f544f1",
  "venues": {
   "-Agora/COVID-19": {
@@ -94,8 +94,8 @@
    "invitations": [
     {
      "cdate": 1793577600000,
-     "duedate": 1796198400000,
-     "expdate": 1796200200000,
+     "duedate": 1796803200000,
+     "expdate": 1796805000000,
      "id": "AAAI.org/2027/Bridge/AIMedHealth/-/Submission",
      "kind": "Submission"
     }
@@ -145,7 +145,8 @@
    "issue": 152,
    "prestige": 1,
    "reminded": [
-    "T-7"
+    "T-7",
+    "T-2"
    ],
    "subtitle": "AAAI 2027 Bridge Bench2Evidence",
    "title": "AAAI 2027 Bridge: From Agent Benchmarks to Deployment Evidence: Bridging Evaluation Science and Deployment Practice",
@@ -196,7 +197,7 @@
    "why": "AAAI-co-located bridge on climate dis/misinformation \u2014 an application-domain NLP topic (with climate/geospatial ties to his background), not safety/eval of AI systems themselves."
   },
   "AAAI.org/2027/Bridge/Cog2Soc": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-07",
    "invitations": [
     {
@@ -222,8 +223,8 @@
    "invitations": [
     {
      "cdate": 1794574740000,
-     "duedate": 1796216340000,
-     "expdate": 1796218140000,
+     "duedate": 1796734740000,
+     "expdate": 1796736540000,
      "id": "AAAI.org/2027/Bridge/Continual_Causality_Novel/-/Submission",
      "kind": "Submission"
     }
@@ -357,7 +358,8 @@
    "issue": 153,
    "prestige": 1,
    "reminded": [
-    "T-7"
+    "T-7",
+    "T-2"
    ],
    "subtitle": "TGA 2027",
    "title": "AAAI-27 Bridge Workshop - Toward General Autoformalization",
@@ -513,7 +515,7 @@
    "why": "AI applied to cybersecurity is an application domain, not alignment/safety/interp/eval of AI systems themselves."
   },
   "AAAI.org/2027/Workshop/ANTHROLOGOS": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-11",
    "invitations": [
     {
@@ -926,8 +928,8 @@
    "invitations": [
     {
      "cdate": 1791129600000,
-     "duedate": 1796126340000,
-     "expdate": 1796128140000,
+     "duedate": 1796212740000,
+     "expdate": 1796214540000,
      "id": "AAAI.org/2027/Workshop/NeSy-FM/-/Submission",
      "kind": "Submission"
     }
@@ -1179,6 +1181,27 @@
    "verdict": "core",
    "website": "https://multiagents.org",
    "why": "AAAI workshop on measuring collective intelligence in agentic systems \u2014 measurement/evaluation of agent behavior is the agent-evaluation core bullet."
+  },
+  "ACM.org/AIware/2027/Conference": {
+   "archived": false,
+   "first_seen": "2026-12-01",
+   "invitations": [
+    {
+     "cdate": 1795968000000,
+     "duedate": 1803715200000,
+     "expdate": 1803717000000,
+     "id": "ACM.org/AIware/2027/Conference/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "AIware 2027",
+   "title": "4th ACM/IEEE International Conference on AI-powered Software",
+   "verdict": "adjacent",
+   "website": "https://conf.researchr.org/home/aiware-2027",
+   "why": "AI-powered software engineering is applied ML/systems, not alignment, interpretability, or agent evaluation."
   },
   "ACM.org/CIKM/2026/Workshop/EARL": {
    "archived": true,
@@ -1517,13 +1540,13 @@
    "why": "Demo track \u2014 demos are explicitly adjacent regardless of host, and web topics hit no core bullet."
   },
   "ACM.org/TheWebConf/2027/PhD_Symposium": {
-   "archived": true,
-   "first_seen": "2026-10-01",
+   "archived": false,
+   "first_seen": "2026-12-01",
    "invitations": [
     {
-     "cdate": 1790805600000,
-     "duedate": 1794776400000,
-     "expdate": 1794778200000,
+     "cdate": 1796032880638,
+     "duedate": 1799323140000,
+     "expdate": 1799324940000,
      "id": "ACM.org/TheWebConf/2027/PhD_Symposium/-/Submission",
      "kind": "Submission"
     }
@@ -2992,8 +3015,8 @@
    "invitations": [
     {
      "cdate": 1790798400000,
-     "duedate": 1795993200000,
-     "expdate": 1795995000000,
+     "duedate": 1797375600000,
+     "expdate": 1797377400000,
      "id": "DASE-AI/2026/-/Submission",
      "kind": "Submission"
     }
@@ -3071,13 +3094,13 @@
    "why": "Digital-humanities conference \u2014 explicitly listed as 'no'."
   },
   "DH_Benelux/2026/Conference": {
-   "archived": true,
-   "first_seen": "2026-11-11",
+   "archived": false,
+   "first_seen": "2026-12-01",
    "invitations": [
     {
      "cdate": 1790805600000,
-     "duedate": 1795172400000,
-     "expdate": 1795174200000,
+     "duedate": 1796209200000,
+     "expdate": 1796211000000,
      "id": "DH_Benelux/2026/Conference/-/Submission",
      "kind": "Submission"
     }
@@ -3134,7 +3157,7 @@
    "why": "Digital twins for health is a medicine-domain society meeting without an ML-methods focus."
   },
   "ECA/2027/Conference": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-08-16",
    "invitations": [
     {
@@ -3979,7 +4002,8 @@
    "issue": 151,
    "prestige": 3,
    "reminded": [
-    "T-7"
+    "T-7",
+    "T-2"
    ],
    "subtitle": "FEAR",
    "title": "Third International Workshop on Formal Ethical Agents and Robots",
@@ -4007,6 +4031,27 @@
    "verdict": "no",
    "website": "https://fimh2027.sciencesconf.org/",
    "why": "Cardiac imaging and heart modeling is a medical-imaging domain venue, not ML/NLP or AI safety."
+  },
+  "FLAMM/2027/Workshop": {
+   "archived": false,
+   "first_seen": "2026-12-01",
+   "invitations": [
+    {
+     "cdate": 1796079600000,
+     "duedate": 1803769200000,
+     "expdate": 1803771000000,
+     "id": "FLAMM/2027/Workshop/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "FLAMM2",
+   "title": "Formal Linguistic Approaches to MultiModality 2",
+   "verdict": "no",
+   "website": "https://vicom.info/flamm-2027/",
+   "why": "Formal linguistic approaches to multimodality is pure linguistics with no ML-methods angle."
   },
   "GaC/2027/Conference": {
    "archived": false,
@@ -4482,8 +4527,8 @@
    "invitations": [
     {
      "cdate": 1793385000000,
-     "duedate": 1796063340000,
-     "expdate": 1796065140000,
+     "duedate": 1796113740000,
+     "expdate": 1796115540000,
      "id": "ICVGIP.in/2026/Workshop/MULVA/-/Submission",
      "kind": "Submission"
     }
@@ -4902,8 +4947,8 @@
    "invitations": [
     {
      "cdate": 1790841600000,
-     "duedate": 1796198340000,
-     "expdate": 1796200140000,
+     "duedate": 1799481540000,
+     "expdate": 1799483340000,
      "id": "IEEE.org/ICRA/2027/Arts_and_Robotics/-/Submission",
      "kind": "Submission"
     }
@@ -4923,8 +4968,8 @@
    "invitations": [
     {
      "cdate": 1792483200000,
-     "duedate": 1796108340000,
-     "expdate": 1796110140000,
+     "duedate": 1797667140000,
+     "expdate": 1797668940000,
      "id": "IEEE.org/ICRA/2027/Community_Building_Day/-/Submission",
      "kind": "Submission"
     }
@@ -5905,7 +5950,7 @@
    "why": "XR interfaces for human-robot interaction is HCI/robotics without an ML-methods or foundation-model angle, outside his fields."
   },
   "IEEE.org/MiTA/2027/Conference": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-08-16",
    "invitations": [
     {
@@ -6138,7 +6183,7 @@
    "why": "Theoretical computer science unrelated to ML."
   },
   "ISCOL/2026/Seminar": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-21",
    "invitations": [
     {
@@ -9162,7 +9207,7 @@
    "why": "Robot learning with world models \u2014 world models and robotics are adjacent categories."
   },
   "NeurIPS.cc/2026/Workshop/SB26_Challenge": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-09-30",
    "invitations": [
     {
@@ -9758,6 +9803,27 @@
    "website": "https://next.tongclass.ac.cn/",
    "why": "Institutional general-AI tech day \u2014 regional, low-signal general AI/ML event."
   },
+  "POLEVAL.pl/2026/Workshop": {
+   "archived": false,
+   "first_seen": "2026-12-01",
+   "invitations": [
+    {
+     "cdate": 1796076000000,
+     "duedate": 1797285600000,
+     "expdate": 1797287400000,
+     "id": "POLEVAL.pl/2026/Workshop/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "PolEval 2026",
+   "title": "PolEval 2026 Workshop",
+   "verdict": "adjacent",
+   "website": "https://poleval.pl",
+   "why": "Regional Polish-NLP shared-task campaign; the tasks are not calibration/eval/interp of LLMs per se."
+  },
   "PhraConRep/2027/Conference": {
    "archived": true,
    "first_seen": "2026-11-05",
@@ -9778,6 +9844,27 @@
    "verdict": "no",
    "website": "https://blog.studiumdigitale.uni-frankfurt.de/phracon-2027/",
    "why": "Pure linguistics \u2014 construction grammar, lexicography, and language teaching with no ML angle."
+  },
+  "Protolang/2027/Conference": {
+   "archived": false,
+   "first_seen": "2026-12-01",
+   "invitations": [
+    {
+     "cdate": 1796079600000,
+     "duedate": 1803769200000,
+     "expdate": 1803771000000,
+     "id": "Protolang/2027/Conference/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "Protolang 2027",
+   "title": "Protolang 2027",
+   "verdict": "no",
+   "website": "https://sites.google.com/view/protolang-2027/",
+   "why": "Language-evolution/origins-of-language conference is pure linguistics outside ML."
   },
   "Psychometric_Society.org/IMPS/2026/Proceedings": {
    "archived": false,
@@ -10496,6 +10583,48 @@
    "website": "https://socalnlp.github.io/",
    "why": "Regional general-NLP symposium \u2014 profile rates regional AI/ML conferences adjacent."
   },
+  "SuB/2027/Conference": {
+   "archived": false,
+   "first_seen": "2026-12-01",
+   "invitations": [
+    {
+     "cdate": 1796079660000,
+     "duedate": 1805151540000,
+     "expdate": 1805153340000,
+     "id": "SuB/2027/Conference/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "SuB 32",
+   "title": "Sinn und Bedeutung 32",
+   "verdict": "no",
+   "website": "www.sinn-und-bedeutung.com/sub32/",
+   "why": "Sinn und Bedeutung is formal semantics, i.e. pure linguistics with no ML angle."
+  },
+  "SwissText.org/2027/Conference": {
+   "archived": false,
+   "first_seen": "2026-12-01",
+   "invitations": [
+    {
+     "cdate": 1796079600000,
+     "duedate": 1803941940000,
+     "expdate": 1803943740000,
+     "id": "SwissText.org/2027/Conference/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "SwissText 2027",
+   "title": "12th Swiss Text Analytics Conference",
+   "verdict": "adjacent",
+   "website": "https://www.swisstext.org/",
+   "why": "Regional/national text-analytics conference, general NLP rather than any core topic."
+  },
   "TAAI.org/2026/Conference": {
    "archived": true,
    "first_seen": "2026-08-16",
@@ -10778,8 +10907,8 @@
    "invitations": [
     {
      "cdate": 1792890000000,
-     "duedate": 1796122800000,
-     "expdate": 1796124600000,
+     "duedate": 1796382000000,
+     "expdate": 1796383800000,
      "id": "WSDM/2027/Workshop/Context4Agents/-/Submission",
      "kind": "Submission"
     }
@@ -12526,6 +12655,27 @@
    "website": "https://nlp2ct.github.io/COLING-2027-Workshop-AIGCTrustDetect/",
    "why": "AI-generated-content detection and governance is an applied trust/misuse-detection NLP topic, not alignment, interpretability, or evaluation of the AI systems themselves."
   },
+  "coling-iccl.org/COLING/2027/Workshop/Agents4DocData": {
+   "archived": false,
+   "first_seen": "2026-12-01",
+   "invitations": [
+    {
+     "cdate": 1796040000000,
+     "duedate": 1799236740000,
+     "expdate": 1799238540000,
+     "id": "coling-iccl.org/COLING/2027/Workshop/Agents4DocData/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "Agents4DocData 2027",
+   "title": "The First Workshop on Agentic Intelligence and Grounded Reasoning over Documents and Structured Data",
+   "verdict": "adjacent",
+   "website": "https://agents4docdata-workshop.github.io/coling-2027/",
+   "why": "Applied-agents workshop (agents for documents/structured data) \u2014 agents are the setting, not evaluation or interpretability of them."
+  },
   "coling-iccl.org/COLING/2027/Workshop/BilingLM": {
    "archived": false,
    "first_seen": "2026-11-20",
@@ -12694,6 +12844,48 @@
    "website": "https://www.loresmt.org/",
    "why": "Low-resource machine translation is multilingual NLP, not a core topic."
   },
+  "coling-iccl.org/COLING/2027/Workshop/MeLLM": {
+   "archived": false,
+   "first_seen": "2026-12-01",
+   "invitations": [
+    {
+     "cdate": 1796040000000,
+     "duedate": 1802433600000,
+     "expdate": 1802435400000,
+     "id": "coling-iccl.org/COLING/2027/Workshop/MeLLM/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "MeLLM",
+   "title": "The 2nd Workshop on Multilinguality in the Era of Large Language Models",
+   "verdict": "adjacent",
+   "website": "https://www.mellm.org/index.html",
+   "why": "Multilinguality in LLMs is a general NLP topic outside the core bullets."
+  },
+  "coling-iccl.org/COLING/2027/Workshop/MeLLM_ARR_Commitment": {
+   "archived": false,
+   "first_seen": "2026-12-01",
+   "invitations": [
+    {
+     "cdate": 1796083200000,
+     "duedate": 1803643200000,
+     "expdate": 1803645000000,
+     "id": "coling-iccl.org/COLING/2027/Workshop/MeLLM_ARR_Commitment/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "MeLLM",
+   "title": "The 2nd Workshop on Multilinguality in the Era of Large Language Models",
+   "verdict": "adjacent",
+   "website": "https://www.mellm.org/index.html",
+   "why": "ARR-commitment track of the multilinguality workshop, same general-NLP topic as the main workshop."
+  },
   "coling-iccl.org/COLING/2027/Workshop/SIGTYP": {
    "archived": false,
    "first_seen": "2026-11-21",
@@ -12735,6 +12927,27 @@
    "verdict": "core",
    "website": "https://slteval.github.io/",
    "why": "The workshop's own topic is evaluation of speech and language AI systems, hitting the evaluation-of-AI-systems-themselves core bullet at a reputable host (COLING)."
+  },
+  "coling-iccl.org/COLING/2027/Workshop/SLT-Eval_ARR_Commitment": {
+   "archived": false,
+   "first_seen": "2026-12-01",
+   "invitations": [
+    {
+     "cdate": 1795977000000,
+     "duedate": 1801333800000,
+     "expdate": 1801335600000,
+     "id": "coling-iccl.org/COLING/2027/Workshop/SLT-Eval_ARR_Commitment/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": 158,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "SLT-Eval 2027",
+   "title": "1st Speech and Language Technologies Evaluation Workshop",
+   "verdict": "core",
+   "website": "https://slteval.github.io/",
+   "why": "ARR-commitment track of a workshop whose own topic is evaluation of speech/language AI systems, hitting the evaluation-of-AI-systems core bullet."
   },
   "coling-iccl.org/COLING/2027/Workshop/UserPlural": {
    "archived": false,
@@ -13141,6 +13354,27 @@
    "website": "https://africanlp.github.io/2027",
    "why": "African-language NLP at EACL \u2014 multilingual/low-resource NLP, adjacent by the profile's multilingual rule."
   },
+  "eacl.org/EACL/2027/Workshop/AfricaNLP_ARR_Commitment": {
+   "archived": false,
+   "first_seen": "2026-12-01",
+   "invitations": [
+    {
+     "cdate": 1795989600000,
+     "duedate": 1798035120000,
+     "expdate": 1798036920000,
+     "id": "eacl.org/EACL/2027/Workshop/AfricaNLP_ARR_Commitment/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "AfricaNLP 2027 ARR Commitment",
+   "title": "8th Workshop on African Natural Language Processing (ARR Commitment)",
+   "verdict": "adjacent",
+   "website": "https://africanlp.github.io/2027",
+   "why": "ARR-commitment track for African-language NLP, a multilingual/regional topic outside the core bullets."
+  },
   "eacl.org/EACL/2027/Workshop/ArgMining": {
    "archived": false,
    "first_seen": "2026-11-24",
@@ -13267,6 +13501,27 @@
    "website": "https://field-matters.github.io/",
    "why": "NLP applications to field linguistics \u2014 low-resource/documentation NLP rather than pure linguistics, so adjacent not no."
   },
+  "eacl.org/EACL/2027/Workshop/Field_Matters_ARR_Commitment": {
+   "archived": false,
+   "first_seen": "2026-12-01",
+   "invitations": [
+    {
+     "cdate": 1795906800000,
+     "duedate": 1798027140000,
+     "expdate": 1798028940000,
+     "id": "eacl.org/EACL/2027/Workshop/Field_Matters_ARR_Commitment/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "Field Matters 2027",
+   "title": "Sixth Workshop on NLP Applications to Field Linguistics",
+   "verdict": "adjacent",
+   "website": "https://field-matters.github.io/",
+   "why": "ARR-commitment track on NLP applications to field linguistics \u2014 applied NLP, not eval/interp/alignment of AI systems."
+  },
   "eacl.org/EACL/2027/Workshop/LInDA": {
    "archived": false,
    "first_seen": "2026-11-16",
@@ -13287,6 +13542,27 @@
    "verdict": "adjacent",
    "website": "https://linda-workshop.github.io/",
    "why": "Linguistic information for downstream NLP applications \u2014 general NLP-methods workshop, no core bullet."
+  },
+  "eacl.org/EACL/2027/Workshop/LInDA_ARR_Commitment": {
+   "archived": false,
+   "first_seen": "2026-12-01",
+   "invitations": [
+    {
+     "cdate": 1795958566400,
+     "duedate": 1797980340000,
+     "expdate": 1797982140000,
+     "id": "eacl.org/EACL/2027/Workshop/LInDA_ARR_Commitment/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "LInDA 2027",
+   "title": "First Workshop on Linguistic Information for Downstream Applications",
+   "verdict": "adjacent",
+   "website": "https://linda-workshop.github.io/",
+   "why": "ARR-commitment track on linguistic information for downstream NLP applications, a general NLP topic."
   },
   "eacl.org/EACL/2027/Workshop/LoResLM": {
    "archived": false,
@@ -13477,6 +13753,48 @@
    "website": "https://www.silkroadnlp.org/",
    "why": "Multilingual/low-resource NLP for one language family at EACL \u2014 general NLP workshop topic, not a core bullet."
   },
+  "eacl.org/EACL/2027/Workshop/SlavicNLP": {
+   "archived": false,
+   "first_seen": "2026-12-01",
+   "invitations": [
+    {
+     "cdate": 1795745028400,
+     "duedate": 1799927940000,
+     "expdate": 1799929740000,
+     "id": "eacl.org/EACL/2027/Workshop/SlavicNLP/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "SlavicNLP 2027",
+   "title": "11th Workshop on Slavic Natural Language Processing",
+   "verdict": "adjacent",
+   "website": "https://bsnlp.cs.helsinki.fi/",
+   "why": "Slavic-language NLP is regional/multilingual NLP, not a core topic."
+  },
+  "eacl.org/EACL/2027/Workshop/SlavicNLP_ARR_Commitment": {
+   "archived": false,
+   "first_seen": "2026-12-01",
+   "invitations": [
+    {
+     "cdate": 1795708216400,
+     "duedate": 1800151140000,
+     "expdate": 1800152940000,
+     "id": "eacl.org/EACL/2027/Workshop/SlavicNLP_ARR_Commitment/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "SlavicNLP 2027",
+   "title": "11th Workshop on Slavic Natural Language Processing",
+   "verdict": "adjacent",
+   "website": "https://bsnlp.cs.helsinki.fi/",
+   "why": "ARR-commitment track of the Slavic NLP workshop, same regional/multilingual topic."
+  },
   "etaps.org/ETAPS/2027/Workshop/RRRR": {
    "archived": false,
    "first_seen": "2026-11-10",
@@ -13584,6 +13902,27 @@
    "verdict": "no",
    "website": "https://hidden-ref.org/hidden-ref-competition/",
    "why": "Research-assessment/culture competition about recognizing hidden research contributions \u2014 not ML or NLP at all."
+  },
+  "humanrobotinteraction.org/HRI/2027/Workshop/XR4HRI": {
+   "archived": false,
+   "first_seen": "2026-12-01",
+   "invitations": [
+    {
+     "cdate": 1796079600000,
+     "duedate": 1801868400000,
+     "expdate": 1801870200000,
+     "id": "humanrobotinteraction.org/HRI/2027/Workshop/XR4HRI/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "XR4HRI",
+   "title": "Extended Reality for Human-Robot Interaction",
+   "verdict": "no",
+   "website": "https://xr4hri.github.io/",
+   "why": "XR interfaces for human-robot interaction is HCI/robotics systems work with no ML or foundation-model angle."
   },
   "icsdweb.aegean.gr/AIRodyssey/2027/Conference": {
    "archived": false,
@@ -14785,8 +15124,29 @@
    "website": "https://yayayayayayaa.github.io/sdu-ai-conference/",
    "why": "Brand-new general regional AI conference \u2014 regional/national AI conferences are adjacent."
   },
-  "semantic-actual.ru/CCSDA/2026/Conference": {
+  "semantic-actual.ru/APSDA/2027/Conference": {
    "archived": false,
+   "first_seen": "2026-12-01",
+   "invitations": [
+    {
+     "cdate": 1792443600000,
+     "duedate": 1797364800000,
+     "expdate": 1797366600000,
+     "id": "semantic-actual.ru/APSDA/2027/Conference/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "APSDA 2027",
+   "title": "Actual Problems in Semantic Data Analysis",
+   "verdict": "adjacent",
+   "website": "https://semantic-actual.ru/",
+   "why": "Regional semantic-data-analysis conference, general NLP/semantics rather than any core topic."
+  },
+  "semantic-actual.ru/CCSDA/2026/Conference": {
+   "archived": true,
    "first_seen": "2026-10-20",
    "invitations": [
     {
