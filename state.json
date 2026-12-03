@@ -1,7 +1,7 @@
 {
  "backfill_date": "2026-08-16",
  "last_digest": "2026-11-30",
- "last_run": "2026-12-02T11:41:50.758298+00:00",
+ "last_run": "2026-12-03T15:45:26.264389+00:00",
  "profile_hash": "f01f3e2ff8231e1303801c524d67178454951acca6ac7eae3b40862a70f544f1",
  "venues": {
   "-Agora/COVID-19": {
@@ -68,13 +68,13 @@
    "why": "Agentic AI and explainability applied to healthcare \u2014 a 'trustworthy X' application domain, not alignment/interp/eval of AI itself."
   },
   "AAAI.org/2027/Bridge/AI4InclusiveEdu": {
-   "archived": true,
-   "first_seen": "2026-11-12",
+   "archived": false,
+   "first_seen": "2026-12-03",
    "invitations": [
     {
      "cdate": 1794481200000,
-     "duedate": 1796173140000,
-     "expdate": 1796174940000,
+     "duedate": 1796385540000,
+     "expdate": 1796387340000,
      "id": "AAAI.org/2027/Bridge/AI4InclusiveEdu/-/Submission",
      "kind": "Submission"
     }
@@ -144,7 +144,9 @@
    ],
    "issue": 152,
    "prestige": 1,
-   "reminded": [],
+   "reminded": [
+    "T-7"
+   ],
    "subtitle": "AAAI 2027 Bridge Bench2Evidence",
    "title": "AAAI 2027 Bridge: From Agent Benchmarks to Deployment Evidence: Bridging Evaluation Science and Deployment Practice",
    "verdict": "core",
@@ -194,7 +196,7 @@
    "why": "AAAI-co-located bridge on climate dis/misinformation \u2014 an application-domain NLP topic (with climate/geospatial ties to his background), not safety/eval of AI systems themselves."
   },
   "AAAI.org/2027/Bridge/Cog2Soc": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-02",
    "invitations": [
     {
@@ -354,7 +356,9 @@
    ],
    "issue": 153,
    "prestige": 1,
-   "reminded": [],
+   "reminded": [
+    "T-7"
+   ],
    "subtitle": "TGA 2027",
    "title": "AAAI-27 Bridge Workshop - Toward General Autoformalization",
    "verdict": "core",
@@ -833,7 +837,7 @@
    "why": "AAAI workshop squarely on alignment/oversight of agent behavior (whose interests agents serve), hitting the agent-oversight core bullet."
   },
   "AAAI.org/2027/Workshop/MATH4AI": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-04",
    "invitations": [
     {
@@ -917,7 +921,7 @@
    "why": "Multi-objective/multi-task optimization methodology \u2014 general ML robustness methods, not alignment/safety/interp/eval of AI systems."
   },
   "AAAI.org/2027/Workshop/NeSy-FM": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-04",
    "invitations": [
     {
@@ -980,7 +984,7 @@
    "why": "Neurosymbolic LLM+knowledge-graph reasoning at AAAI is a general LLM workshop, not interp/eval/alignment or a MATH-AI-style flagship reasoning venue."
   },
   "AAAI.org/2027/Workshop/PGAI4E": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-17",
    "invitations": [
     {
@@ -2863,8 +2867,8 @@
    "invitations": [
     {
      "cdate": 1792249200000,
-     "duedate": 1796558400000,
-     "expdate": 1796560200000,
+     "duedate": 1797163200000,
+     "expdate": 1797165000000,
      "id": "CPAL.cc/2027/Proceedings_Track/-/Submission",
      "kind": "Submission"
     }
@@ -2905,8 +2909,8 @@
    "invitations": [
     {
      "cdate": 1793890800000,
-     "duedate": 1797422400000,
-     "expdate": 1797424200000,
+     "duedate": 1797595200000,
+     "expdate": 1797597000000,
      "id": "CPAL.cc/2027/Rising_Stars_Track/-/Submission",
      "kind": "Submission"
     }
@@ -2926,8 +2930,8 @@
    "invitations": [
     {
      "cdate": 1794495600000,
-     "duedate": 1796990400000,
-     "expdate": 1796992200000,
+     "duedate": 1797422400000,
+     "expdate": 1797424200000,
      "id": "CPAL.cc/2027/Tutorial_Track/-/Submission",
      "kind": "Submission"
     }
@@ -6160,17 +6164,15 @@
    "invitations": [
     {
      "cdate": 1792584000000,
-     "duedate": 1796385540000,
-     "expdate": 1796387340000,
+     "duedate": 1796990340000,
+     "expdate": 1796992140000,
      "id": "IEEE.org/SaTML/2027/Workshop/AdvML-Frontiers/-/Submission",
      "kind": "Submission"
     }
    ],
    "issue": 149,
    "prestige": 2,
-   "reminded": [
-    "T-7"
-   ],
+   "reminded": [],
    "subtitle": "AdvML-Frontiers-SaTML 2027",
    "title": "AdvML-Frontiers @ SaTML: Human-Centered Trustworthy Machine Learning",
    "verdict": "core",
@@ -6451,7 +6453,7 @@
    "why": "Applied/industry data-science track at KDD \u2014 industry tracks and data-infrastructure topics are explicitly adjacent, and KDD is not in the core main-track list."
   },
   "KDD.org/2027/Research_Track_Cycle_2": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-24",
    "invitations": [
     {
@@ -10521,8 +10523,8 @@
    "invitations": [
     {
      "cdate": 1789945200000,
-     "duedate": 1797465540000,
-     "expdate": 1797467340000,
+     "duedate": 1799020740000,
+     "expdate": 1799022540000,
      "id": "SPELLL.org/2027/Conference/-/Submission",
      "kind": "Submission"
     }
@@ -10794,8 +10796,8 @@
    "invitations": [
     {
      "cdate": 1792040400000,
-     "duedate": 1797310800000,
-     "expdate": 1797312600000,
+     "duedate": 1798001940000,
+     "expdate": 1798003740000,
      "id": "TUplus/2027/Workshop/-/Submission",
      "kind": "Submission"
     }
@@ -12568,7 +12570,7 @@
    "why": "Established causal learning and reasoning ML conference \u2014 general ML topic outside the core bullets and not one of the listed flagship main tracks."
   },
   "chilconference.org/CHIL/2027/Conference": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-02",
    "invitations": [
     {
@@ -12972,8 +12974,8 @@
    "invitations": [
     {
      "cdate": 1792893600000,
-     "duedate": 1798243200000,
-     "expdate": 1798245000000,
+     "duedate": 1799668740000,
+     "expdate": 1799670540000,
      "id": "coling-iccl.org/COLING/2027/Workshop/LoResMT/-/Submission",
      "kind": "Submission"
     }
@@ -13398,8 +13400,8 @@
    "invitations": [
     {
      "cdate": 1794009600000,
-     "duedate": 1799452800000,
-     "expdate": 1799454600000,
+     "duedate": 1798027140000,
+     "expdate": 1798028940000,
      "id": "eacl.org/EACL/2027/SRW_ARR_Commitment/-/Submission",
      "kind": "Submission"
     }
