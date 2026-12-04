@@ -1,7 +1,7 @@
 {
  "backfill_date": "2026-08-16",
  "last_digest": "2026-11-30",
- "last_run": "2026-12-03T15:45:26.264389+00:00",
+ "last_run": "2026-12-04T21:25:57.446385+00:00",
  "profile_hash": "f01f3e2ff8231e1303801c524d67178454951acca6ac7eae3b40862a70f544f1",
  "venues": {
   "-Agora/COVID-19": {
@@ -68,7 +68,7 @@
    "why": "Agentic AI and explainability applied to healthcare \u2014 a 'trustworthy X' application domain, not alignment/interp/eval of AI itself."
   },
   "AAAI.org/2027/Bridge/AI4InclusiveEdu": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-03",
    "invitations": [
     {
@@ -259,13 +259,13 @@
    "why": "Previously-published track of the same continual-causality bridge, so same verdict as the workshop's general-ML topic."
   },
   "AAAI.org/2027/Bridge/Data2AgentEx": {
-   "archived": true,
-   "first_seen": "2026-11-07",
+   "archived": false,
+   "first_seen": "2026-12-04",
    "invitations": [
     {
      "cdate": 1793768400000,
-     "duedate": 1796187600000,
-     "expdate": 1796189400000,
+     "duedate": 1798002000000,
+     "expdate": 1798003800000,
      "id": "AAAI.org/2027/Bridge/Data2AgentEx/-/Submission",
      "kind": "Submission"
     }
@@ -327,8 +327,8 @@
    "invitations": [
     {
      "cdate": 1794099540000,
-     "duedate": 1796345940000,
-     "expdate": 1796347740000,
+     "duedate": 1796471940000,
+     "expdate": 1796473740000,
      "id": "AAAI.org/2027/Bridge/StreamingCL/-/Submission",
      "kind": "Submission"
     }
@@ -1113,7 +1113,7 @@
    "why": "Self-described systems/OS-infrastructure workshop beneath evolving agents (isolation, versioning, rollback) \u2014 systems-flavored agent venue; trust word alone isn't core."
   },
   "AAAI.org/2027/Workshop/ToM4AI": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-10",
    "invitations": [
     {
@@ -2462,6 +2462,27 @@
    "website": "https://www.zacharygoodsell.com/ai-philosophy-competition",
    "why": "Philosophy essay competition on a personal site, not an ML/NLP research venue."
   },
+  "AIRES/2027/Poster_Track": {
+   "archived": false,
+   "first_seen": "2026-12-04",
+   "invitations": [
+    {
+     "cdate": 1796166000000,
+     "duedate": 1800964740000,
+     "expdate": 1800966540000,
+     "id": "AIRES/2027/Poster_Track/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "AIRES 2027 Poster Track",
+   "title": "AIRES 2027 Poster Track",
+   "verdict": "adjacent",
+   "website": "https://2027.aires-symposium.org/home",
+   "why": "Standalone AI symposium (poster track) whose scope I can't confirm hits alignment/interp/agent-eval, so the unsure-goes-adjacent rule applies."
+  },
   "AIRES/2027/Symposium": {
    "archived": true,
    "first_seen": "2026-10-01",
@@ -2482,6 +2503,69 @@
    "verdict": "adjacent",
    "website": "https://2027.aires-symposium.org/",
    "why": "AI risks in education is 'safe X' with education as the application domain, which the profile rules adjacent, not core."
+  },
+  "AITC/2027/Auto_Track": {
+   "archived": false,
+   "first_seen": "2026-12-04",
+   "invitations": [
+    {
+     "cdate": 1796382000000,
+     "duedate": 1801436340000,
+     "expdate": 1801438140000,
+     "id": "AITC/2027/Auto_Track/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": 159,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "AITC 2027 Auto",
+   "title": "Autonomous AI Track - Second international conference on transparent and human-compatible AI",
+   "verdict": "core",
+   "website": "https://aitc2027.cc/",
+   "why": "Autonomous-AI track of a conference dedicated to transparent and human-compatible AI \u2014 interpretability plus alignment of AI systems themselves, a core bullet at a small dedicated venue."
+  },
+  "AITC/2027/Early_Track": {
+   "archived": false,
+   "first_seen": "2026-12-04",
+   "invitations": [
+    {
+     "cdate": 1796382000000,
+     "duedate": 1801436340000,
+     "expdate": 1801438140000,
+     "id": "AITC/2027/Early_Track/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": 160,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "AITC 2027 Early",
+   "title": "EARLY TRACK - Second international conference on transparent and human-compatible AI",
+   "verdict": "core",
+   "website": "https://aitc2027.cc/",
+   "why": "Early-round track inherits the conference's own topic \u2014 transparency and human-compatible AI, i.e. the interpretability/alignment core bullet."
+  },
+  "AITC/2027/Main_Track": {
+   "archived": false,
+   "first_seen": "2026-12-04",
+   "invitations": [
+    {
+     "cdate": 1796382000000,
+     "duedate": 1806530340000,
+     "expdate": 1806532140000,
+     "id": "AITC/2027/Main_Track/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": 161,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "AITC 2027 Main",
+   "title": "MAIN TRACK - Second international conference on transparent and human-compatible AI",
+   "verdict": "core",
+   "website": "https://aitc2027.cc/",
+   "why": "Main track of a venue whose own topic is transparent, human-compatible AI \u2014 squarely the alignment/interpretability-of-AI-systems core bullet."
   },
   "AJCAI/2026/Workshop/AI4Science": {
    "archived": true,
@@ -4136,6 +4220,27 @@
    "website": "https://www.sophiehsqq.com/Social_Computing_Workshop_2026.html",
    "why": "Social computing is at best ML/NLP-adjacent computational social science, touching no core bullet; unsure leans adjacent."
   },
+  "HLRI/2027/Institute": {
+   "archived": false,
+   "first_seen": "2026-12-04",
+   "invitations": [
+    {
+     "cdate": 1796371200000,
+     "duedate": 1801468740000,
+     "expdate": 1801470540000,
+     "id": "HLRI/2027/Institute/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "HLRI 2027",
+   "title": "Seventeenth Heritage Language Research Institute",
+   "verdict": "no",
+   "website": "https://nhlrc.ucla.edu/nhlrc/event/17830",
+   "why": "Heritage-language research institute is pure linguistics/acquisition with no ML-methods angle."
+  },
   "HPSCAI/2026/Conference": {
    "archived": true,
    "first_seen": "2026-08-16",
@@ -4521,13 +4626,13 @@
    "why": "National computer vision/graphics conference \u2014 regional vision venue, adjacent."
   },
   "ICVGIP.in/2026/Workshop/AVEO": {
-   "archived": true,
-   "first_seen": "2026-11-24",
+   "archived": false,
+   "first_seen": "2026-12-04",
    "invitations": [
     {
      "cdate": 1793557800000,
-     "duedate": 1795631340000,
-     "expdate": 1795633140000,
+     "duedate": 1796495340000,
+     "expdate": 1796497140000,
      "id": "ICVGIP.in/2026/Workshop/AVEO/-/Submission",
      "kind": "Submission"
     }
@@ -6172,7 +6277,9 @@
    ],
    "issue": 149,
    "prestige": 2,
-   "reminded": [],
+   "reminded": [
+    "T-7"
+   ],
    "subtitle": "AdvML-Frontiers-SaTML 2027",
    "title": "AdvML-Frontiers @ SaTML: Human-Centered Trustworthy Machine Learning",
    "verdict": "core",
@@ -7043,6 +7150,27 @@
    "website": "https://nerc2026.github.io/",
    "why": "Regional robotics colloquium without his core topics."
   },
+  "NLDB/2027/Conference": {
+   "archived": false,
+   "first_seen": "2026-12-04",
+   "invitations": [
+    {
+     "cdate": 1796220473500,
+     "duedate": 1803038400000,
+     "expdate": 1803040200000,
+     "id": "NLDB/2027/Conference/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "NLDB2027",
+   "title": "The 32nd Annual International Conference on Natural Language & Information Systems",
+   "verdict": "adjacent",
+   "website": "https://nldb2027.unibuc.ro/",
+   "why": "Long-established general NLP-and-information-systems conference; its topic matches no core bullet and it is not a flagship-family main track."
+  },
   "NLDL.org/2027/Abstracts": {
    "archived": true,
    "first_seen": "2026-09-23",
@@ -7063,6 +7191,27 @@
    "verdict": "adjacent",
    "website": "https://www.nldl.org/submission/call-for-papers",
    "why": "Abstracts track of a regional Nordic deep-learning conference."
+  },
+  "NeuS/2027/Conference": {
+   "archived": false,
+   "first_seen": "2026-12-04",
+   "invitations": [
+    {
+     "cdate": 1796392800000,
+     "duedate": 1802152740000,
+     "expdate": 1802154540000,
+     "id": "NeuS/2027/Conference/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "NeuS 2027",
+   "title": "4th International Conference on Neuro-symbolic Systems (NeuS 2027)",
+   "verdict": "adjacent",
+   "website": "https://cps-vo.org/group/neus-2027",
+   "why": "Neuro-symbolic systems is a general ML-methods area, not alignment/interp/agent evaluation, and reasoning here is not LLM-math at a flagship family."
   },
   "NeurIPS.cc/2026/Affinity_Support_Pilot_Program": {
    "archived": true,
@@ -10037,8 +10186,8 @@
    "invitations": [
     {
      "cdate": 1793397600000,
-     "duedate": 1796853600000,
-     "expdate": 1796855400000,
+     "duedate": 1797116340000,
+     "expdate": 1797118140000,
      "id": "REIL/2027/Seminar/-/Submission",
      "kind": "Submission"
     }
@@ -11004,7 +11153,7 @@
    "why": "Open citations and scholarly metadata \u2014 bibliometrics/infrastructure with no ML-methods angle."
   },
   "WSDM/2027/Workshop/Context4Agents": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-25",
    "invitations": [
     {
@@ -11714,8 +11863,8 @@
    "invitations": [
     {
      "cdate": 1793520000000,
-     "duedate": 1796468340000,
-     "expdate": 1796470140000,
+     "duedate": 1797076740000,
+     "expdate": 1797078540000,
      "id": "aclweb.org/NAACL/2027/Demo_Track/-/Submission",
      "kind": "Submission"
     }
@@ -12841,6 +12990,27 @@
    "verdict": "adjacent",
    "website": "https://bilinglm.github.io/",
    "why": "ARR-commitment track of BilingLM \u2014 same multilingual-LM topic, same adjacent verdict as the workshop."
+  },
+  "coling-iccl.org/COLING/2027/Workshop/CMCL": {
+   "archived": false,
+   "first_seen": "2026-12-04",
+   "invitations": [
+    {
+     "cdate": 1796338800000,
+     "duedate": 1800100800000,
+     "expdate": 1800102600000,
+     "id": "coling-iccl.org/COLING/2027/Workshop/CMCL/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "COLING 2027 Workshop CMCL",
+   "title": "COLING 2027 Workshop on Cognitive Modeling and Computational Linguistics",
+   "verdict": "adjacent",
+   "website": "https://sites.google.com/view/cmclworkshop",
+   "why": "Computational psycholinguistics workshop using LMs as cognitive models \u2014 an ML/NLP workshop about human cognition, not evaluating or interpreting the models themselves."
   },
   "coling-iccl.org/COLING/2027/Workshop/CMCL_ARR_Commitment": {
    "archived": false,
@@ -14451,7 +14621,7 @@
    "why": "Affinity-group proceedings volume like WiML/Widening NLP, which the profile explicitly lists as no."
   },
   "ntu.edu.tw/National_Taiwan_University/Fall_2026/PP-MiniConf": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-29",
    "invitations": [
     {
@@ -15380,8 +15550,8 @@
    "invitations": [
     {
      "cdate": 1794830400000,
-     "duedate": 1797508740000,
-     "expdate": 1797510540000,
+     "duedate": 1799135940000,
+     "expdate": 1799137740000,
      "id": "stanford.edu/Stanford_University/AIMS/2027/Conference/-/Submission",
      "kind": "Submission"
     }
