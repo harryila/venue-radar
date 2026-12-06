@@ -1,7 +1,7 @@
 {
  "backfill_date": "2026-08-16",
  "last_digest": "2026-11-30",
- "last_run": "2026-12-05T21:14:15.799378+00:00",
+ "last_run": "2026-12-06T21:10:28.705801+00:00",
  "profile_hash": "f01f3e2ff8231e1303801c524d67178454951acca6ac7eae3b40862a70f544f1",
  "venues": {
   "-Agora/COVID-19": {
@@ -145,7 +145,8 @@
    "issue": 152,
    "prestige": 1,
    "reminded": [
-    "T-7"
+    "T-7",
+    "T-2"
    ],
    "subtitle": "AAAI 2027 Bridge Bench2Evidence",
    "title": "AAAI 2027 Bridge: From Agent Benchmarks to Deployment Evidence: Bridging Evaluation Science and Deployment Practice",
@@ -4857,6 +4858,27 @@
    "verdict": "no",
    "website": "https://sites.google.com/view/eaih-bhi2026/home?pli=1&authuser=0",
    "why": "Equitable-AI-in-health application venue, matching the Trustworthy-FMs-in-medical calibration example of no."
+  },
+  "IEEE.org/EMBS/NER/2027/Abstracts": {
+   "archived": false,
+   "first_seen": "2026-12-06",
+   "invitations": [
+    {
+     "cdate": 1796572800000,
+     "duedate": 1811973540000,
+     "expdate": 1811975340000,
+     "id": "IEEE.org/EMBS/NER/2027/Abstracts/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "NER 2027 Abstracts",
+   "title": "IEEE EMBS NER 2027 Abstracts",
+   "verdict": "no",
+   "website": "https://neuro.embs.org/2027/",
+   "why": "Neural engineering (biomedical/neurotech) abstracts \u2014 medicine/biology without an ML-methods angle."
   },
   "IEEE.org/Humanoids/2026/HSR": {
    "archived": true,
@@ -11949,8 +11971,8 @@
    "invitations": [
     {
      "cdate": 1795500000000,
-     "duedate": 1801987140000,
-     "expdate": 1801988940000,
+     "duedate": 1801915140000,
+     "expdate": 1801916940000,
      "id": "aclweb.org/NAACL/2027/Workshop/CHum/-/Submission",
      "kind": "Submission"
     }
@@ -13761,8 +13783,8 @@
    "invitations": [
     {
      "cdate": 1791842400000,
-     "duedate": 1797285600000,
-     "expdate": 1797287400000,
+     "duedate": 1798149600000,
+     "expdate": 1798151400000,
      "id": "eacl.org/EACL/2027/Workshop/CHOMPS/-/Submission",
      "kind": "Submission"
     }
@@ -14111,6 +14133,27 @@
    "verdict": "adjacent",
    "website": "https://bsnlp.cs.helsinki.fi/",
    "why": "ARR-commitment track of the Slavic NLP workshop, same regional/multilingual topic."
+  },
+  "eacl.org/EACL/2027/Workshop/VarDial_ARR_Commitment": {
+   "archived": false,
+   "first_seen": "2026-12-06",
+   "invitations": [
+    {
+     "cdate": 1796558400000,
+     "duedate": 1799931540000,
+     "expdate": 1799933340000,
+     "id": "eacl.org/EACL/2027/Workshop/VarDial_ARR_Commitment/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "VarDial 2027",
+   "title": "The Fourteenth Workshop on NLP for Similar Languages, Varieties and Dialects",
+   "verdict": "adjacent",
+   "website": "https://aclsigvar.org/vardial2027",
+   "why": "ARR-commitment track of VarDial, a multilingual/dialect NLP workshop at EACL \u2014 general NLP topic, hits no core bullet."
   },
   "etaps.org/ETAPS/2027/Workshop/RRRR": {
    "archived": false,
