@@ -1,7 +1,7 @@
 {
  "backfill_date": "2026-08-16",
  "last_digest": "2026-12-07",
- "last_run": "2026-12-08T02:53:08.778814+00:00",
+ "last_run": "2026-12-08T23:58:45.549357+00:00",
  "profile_hash": "f01f3e2ff8231e1303801c524d67178454951acca6ac7eae3b40862a70f544f1",
  "venues": {
   "-Agora/COVID-19": {
@@ -131,7 +131,7 @@
    "why": "Trustworthy-X applied venue \u2014 AI for democracy/information ecosystems, not alignment/eval of AI systems themselves."
   },
   "AAAI.org/2027/Bridge/Bench2Evidence": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-10",
    "invitations": [
     {
@@ -218,7 +218,7 @@
    "why": "Human-behavior modeling/social simulation bridge \u2014 agents as setting, not agent evaluation or interpretability."
   },
   "AAAI.org/2027/Bridge/Continual_Causality_Novel": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-13",
    "invitations": [
     {
@@ -307,8 +307,8 @@
    "invitations": [
     {
      "cdate": 1795582800000,
-     "duedate": 1796706000000,
-     "expdate": 1796707800000,
+     "duedate": 1796792340000,
+     "expdate": 1796794140000,
      "id": "AAAI.org/2027/Bridge/STEPS/-/Submission",
      "kind": "Submission"
     }
@@ -728,7 +728,7 @@
    "why": "Foundation models for finance is a finance-application venue, same family as FinNLP which the profile explicitly marks no."
   },
   "AAAI.org/2027/Workshop/FrontierIR": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-19",
    "invitations": [
     {
@@ -3054,6 +3054,27 @@
    "website": "https://csf2027.pl",
    "why": "Canine/animal behavior science with no ML-methods angle \u2014 outside ML/NLP entirely."
   },
+  "CUNI.cz/2027/LPS": {
+   "archived": false,
+   "first_seen": "2026-12-08",
+   "invitations": [
+    {
+     "cdate": 1796770800000,
+     "duedate": 1797807600000,
+     "expdate": 1797809400000,
+     "id": "CUNI.cz/2027/LPS/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "LPS 2027",
+   "title": "CUNI 2027 Linguistics PhD Seminar",
+   "verdict": "no",
+   "website": "https://phd-linguistics.ff.cuni.cz/doctoral-mock-conference/",
+   "why": "Pure linguistics PhD mock-conference seminar, explicitly excluded as pure linguistics with no ML angle."
+  },
   "CUNI.cz/Linguistics_Prague/2027/Conference": {
    "archived": false,
    "first_seen": "2026-11-24",
@@ -4564,7 +4585,7 @@
    "why": "Placeholder-looking conference with no discernible topic and a deadline over a year away."
   },
   "ICLR.cc/2027/BlogPosts": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-31",
    "invitations": [
     {
@@ -6648,11 +6669,11 @@
    "why": "Applied/industry data-science track at KDD \u2014 industry tracks and data-infrastructure topics are explicitly adjacent, and KDD is not in the core main-track list."
   },
   "KDD.org/2027/Research_Track_Cycle_2": {
-   "archived": true,
-   "first_seen": "2026-11-24",
+   "archived": false,
+   "first_seen": "2026-12-08",
    "invitations": [
     {
-     "cdate": 1795435200000,
+     "cdate": 1796731200000,
      "duedate": 1800360000000,
      "expdate": 1800361800000,
      "id": "KDD.org/2027/Research_Track_Cycle_2/-/Submission",
@@ -11858,12 +11879,33 @@
    "website": "https://lotus.kuee.kyoto-u.ac.jp/WAT/WAT2026/",
    "why": "Shared-task system-description track inherits the MT workshop's adjacent verdict."
   },
+  "aclweb.org/ACL/2027/Workshop/AKBC_Shared_Task": {
+   "archived": false,
+   "first_seen": "2026-12-08",
+   "invitations": [
+    {
+     "cdate": 1796079600000,
+     "duedate": 1814615940000,
+     "expdate": 1814617740000,
+     "id": "aclweb.org/ACL/2027/Workshop/AKBC_Shared_Task/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "AKBC 2027 Shared Task",
+   "title": "Workshop on Automated Knowledge Base Construction 2027 Shared Task",
+   "verdict": "adjacent",
+   "website": "https://www.akbc.ws/2027/shared-task/",
+   "why": "Shared-task track of an ACL-co-located knowledge-base-construction workshop; shared tasks are adjacent unless the task is calibration/eval/interp of LLMs, which KBC is not."
+  },
   "aclweb.org/ACL/2027/Workshop/FinNLP": {
    "archived": false,
    "first_seen": "2026-12-08",
    "invitations": [
     {
-     "cdate": 1796581816846,
+     "cdate": 1796746820584,
      "duedate": 1808567940000,
      "expdate": 1808569740000,
      "id": "aclweb.org/ACL/2027/Workshop/FinNLP/-/Submission",
@@ -11884,7 +11926,7 @@
    "first_seen": "2026-12-08",
    "invitations": [
     {
-     "cdate": 1796581829046,
+     "cdate": 1796746820584,
      "duedate": 1810987140000,
      "expdate": 1810988940000,
      "id": "aclweb.org/ACL/2027/Workshop/FinNLP_ARR_Commitment/-/Submission",
@@ -12618,7 +12660,7 @@
    "why": "Avatar/deepfake teleoperator identity-verification is a niche CV/biometrics topic with no LLM angle."
   },
   "ai-days.swiss-ai-center.ch/Swiss_AI_Days/2027/Conference": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-05",
    "invitations": [
     {
@@ -13101,7 +13143,7 @@
    "why": "CogSci tutorials/workshops proposal track \u2014 same cognitive-science topic as the main meeting, not a core bullet."
   },
   "coling-iccl.org/COLING/2027/Industry_Track": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-31",
    "invitations": [
     {
@@ -14309,8 +14351,8 @@
    "invitations": [
     {
      "cdate": 1793487600000,
-     "duedate": 1799535600000,
-     "expdate": 1799537400000,
+     "duedate": 1800572400000,
+     "expdate": 1800574200000,
      "id": "eacl.org/EACL/2027/Workshop/ORACLE/-/Submission",
      "kind": "Submission"
     }
@@ -14606,8 +14648,8 @@
    "invitations": [
     {
      "cdate": 1794398400000,
-     "duedate": 1796986800000,
-     "expdate": 1796988600000,
+     "duedate": 1797033600000,
+     "expdate": 1797035400000,
      "id": "ifaamas.org/AAMAS/2027/AAAI_Track/-/Submission",
      "kind": "Submission"
     }
@@ -14727,7 +14769,7 @@
    "why": "General adaptive/learning-agents workshop at AAMAS; agents are the setting, not agent evaluation or oversight."
   },
   "ifaamas.org/AAMAS/2027/Workshop/LM4GR": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-08",
    "invitations": [
     {
@@ -14814,7 +14856,7 @@
    "why": "Statistical machine-learning theory/methods workshop \u2014 general ML that hits no core bullet."
   },
   "ipmi-conf.org/IPMI/2027/Conference": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-07",
    "invitations": [
     {
