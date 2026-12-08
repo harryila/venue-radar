@@ -1,7 +1,7 @@
 {
  "backfill_date": "2026-08-16",
- "last_digest": "2026-11-30",
- "last_run": "2026-12-06T21:10:28.705801+00:00",
+ "last_digest": "2026-12-07",
+ "last_run": "2026-12-08T02:53:08.778814+00:00",
  "profile_hash": "f01f3e2ff8231e1303801c524d67178454951acca6ac7eae3b40862a70f544f1",
  "venues": {
   "-Agora/COVID-19": {
@@ -52,8 +52,8 @@
    "invitations": [
     {
      "cdate": 1793512800000,
-     "duedate": 1796734800000,
-     "expdate": 1796736600000,
+     "duedate": 1797339600000,
+     "expdate": 1797341400000,
      "id": "AAAI.org/2027/Bridge/AI-Health/-/Submission",
      "kind": "Submission"
     }
@@ -110,7 +110,7 @@
    "why": "AI-for-medicine/healthcare application venue, same category as the 'Trustworthy FMs in Medical Imaging' no-example rather than any core bullet."
   },
   "AAAI.org/2027/Bridge/BRAID": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-07",
    "invitations": [
     {
@@ -176,7 +176,7 @@
    "why": "Epistemic and empirical reasoning brushes belief-updating interests but reads as KR/logic-flavored rather than evaluating LLM-agent behavior, so unsure defaults to adjacent."
   },
   "AAAI.org/2027/Bridge/ClimateSignal": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-16",
    "invitations": [
     {
@@ -307,8 +307,8 @@
    "invitations": [
     {
      "cdate": 1795582800000,
-     "duedate": 1796619600000,
-     "expdate": 1796621400000,
+     "duedate": 1796706000000,
+     "expdate": 1796707800000,
      "id": "AAAI.org/2027/Bridge/STEPS/-/Submission",
      "kind": "Submission"
     }
@@ -358,7 +358,8 @@
    "issue": 153,
    "prestige": 1,
    "reminded": [
-    "T-7"
+    "T-7",
+    "T-2"
    ],
    "subtitle": "TGA 2027",
    "title": "AAAI-27 Bridge Workshop - Toward General Autoformalization",
@@ -732,8 +733,8 @@
    "invitations": [
     {
      "cdate": 1792468800000,
-     "duedate": 1796990400000,
-     "expdate": 1796992200000,
+     "duedate": 1796742000000,
+     "expdate": 1796743800000,
      "id": "AAAI.org/2027/Workshop/FrontierIR/-/Submission",
      "kind": "Submission"
     }
@@ -4436,6 +4437,48 @@
    "website": "https://sites.google.com/view/icamma2026/home?authuser=0",
    "why": "Generic applied-AI regional conference \u2014 adjacent per the regional AI/ML conference rule."
   },
+  "IC2S2.org/2027/Conference": {
+   "archived": false,
+   "first_seen": "2026-12-08",
+   "invitations": [
+    {
+     "cdate": 1796598000000,
+     "duedate": 1802473140000,
+     "expdate": 1802474940000,
+     "id": "IC2S2.org/2027/Conference/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "IC2S2 2027",
+   "title": "13th International Conference on Computational Social Science",
+   "verdict": "adjacent",
+   "website": "https://www.ic2s2-2027.org/",
+   "why": "Computational social science conference; ML-adjacent but not alignment, interpretability, or LLM-agent evaluation."
+  },
+  "IC2S2.org/2027/Tutorials": {
+   "archived": false,
+   "first_seen": "2026-12-08",
+   "invitations": [
+    {
+     "cdate": 1796598000000,
+     "duedate": 1800658740000,
+     "expdate": 1800660540000,
+     "id": "IC2S2.org/2027/Tutorials/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "IC2S2 2027 Tutorials",
+   "title": "13th International Conference on Computational Social Science Tutorials",
+   "verdict": "adjacent",
+   "website": "https://www.ic2s2-2027.org/",
+   "why": "Tutorials track of a computational social science venue; tutorials are adjacent by rule and the topic is not core."
+  },
   "ICAITD/2026/Conference": {
    "archived": true,
    "first_seen": "2026-09-06",
@@ -4864,7 +4907,7 @@
    "first_seen": "2026-12-06",
    "invitations": [
     {
-     "cdate": 1796572800000,
+     "cdate": 1796623200000,
      "duedate": 1811973540000,
      "expdate": 1811975340000,
      "id": "IEEE.org/EMBS/NER/2027/Abstracts/-/Submission",
@@ -4879,6 +4922,27 @@
    "verdict": "no",
    "website": "https://neuro.embs.org/2027/",
    "why": "Neural engineering (biomedical/neurotech) abstracts \u2014 medicine/biology without an ML-methods angle."
+  },
+  "IEEE.org/EMBS/NER/2027/Conference": {
+   "archived": false,
+   "first_seen": "2026-12-08",
+   "invitations": [
+    {
+     "cdate": 1796623200000,
+     "duedate": 1805155140000,
+     "expdate": 1805156940000,
+     "id": "IEEE.org/EMBS/NER/2027/Conference/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "EMBS NER 2027",
+   "title": "IEEE-EMBS International Conference on Neural Engineering (NER)",
+   "verdict": "no",
+   "website": "https://www.embs.org/event/13th-international-conference-on-neural-engineering-ner/",
+   "why": "Neural engineering is biomedical engineering without an ML-methods focus, which the profile excludes."
   },
   "IEEE.org/Humanoids/2026/HSR": {
    "archived": true,
@@ -6162,13 +6226,13 @@
    "why": "Workshop-proposals call at a multimedia processing and retrieval conference \u2014 broad ML/IR, outside the core topics."
   },
   "IEEE.org/MiTA/2027/Conference": {
-   "archived": true,
-   "first_seen": "2026-08-16",
+   "archived": false,
+   "first_seen": "2026-12-08",
    "invitations": [
     {
      "cdate": 1785859200000,
-     "duedate": 1796054340000,
-     "expdate": 1796056140000,
+     "duedate": 1796785140000,
+     "expdate": 1796786940000,
      "id": "IEEE.org/MiTA/2027/Conference/-/Submission",
      "kind": "Submission"
     }
@@ -6416,13 +6480,13 @@
    "why": "Regional computational-linguistics/NLP meeting \u2014 general NLP at a national venue, not a core alignment/interp/agent-eval topic."
   },
   "ISNN/2027/Symposium": {
-   "archived": true,
-   "first_seen": "2026-11-15",
+   "archived": false,
+   "first_seen": "2026-12-08",
    "invitations": [
     {
      "cdate": 1790287200000,
-     "duedate": 1796137200000,
-     "expdate": 1796139000000,
+     "duedate": 1796914800000,
+     "expdate": 1796916600000,
      "id": "ISNN/2027/Symposium/-/Submission",
      "kind": "Submission"
     }
@@ -7117,8 +7181,8 @@
    "invitations": [
     {
      "cdate": 1786953600000,
-     "duedate": 1796630340000,
-     "expdate": 1796632140000,
+     "duedate": 1796803140000,
+     "expdate": 1796804940000,
      "id": "NACIL/2027/Conference/-/Submission",
      "kind": "Submission"
     }
@@ -9973,6 +10037,27 @@
    "website": "https://xai4science.github.io/",
    "why": "Interpretable foundation models for knowledge discovery and trust \u2014 the interpretability-of-AI-systems bullet, in the Interpretability-for-Discovery mold."
   },
+  "NoDaLiDa/2027/Conference": {
+   "archived": false,
+   "first_seen": "2026-12-08",
+   "invitations": [
+    {
+     "cdate": 1796598000000,
+     "duedate": 1800359940000,
+     "expdate": 1800361740000,
+     "id": "NoDaLiDa/2027/Conference/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "NoDaLiDa 2027",
+   "title": "The 26th Nordic Conference on Computational Linguistics",
+   "verdict": "adjacent",
+   "website": "http://nodalida2027.ku.dk/",
+   "why": "Regional (Nordic) computational linguistics conference, explicitly adjacent per the regional-conference rule."
+  },
   "NorSK/2026/Conference": {
    "archived": true,
    "first_seen": "2026-08-16",
@@ -10773,6 +10858,27 @@
    "verdict": "no",
    "website": "https://sites.google.com/view/srvs-workshop",
    "why": "RISC-V hardware/systems with no ML angle, explicitly excluded."
+  },
+  "SSFAM.org/Prix_de_These/2027": {
+   "archived": false,
+   "first_seen": "2026-12-08",
+   "invitations": [
+    {
+     "cdate": 1796626740000,
+     "duedate": 1801263540000,
+     "expdate": 1801265340000,
+     "id": "SSFAM.org/Prix_de_These/2027/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "Prix de These SSFAM 2027",
+   "title": "Prix de Th\u00e8se SSFAM 2027",
+   "verdict": "adjacent",
+   "website": "https://ssfam.org/prix-these/",
+   "why": "Francophone ML society thesis prize; general ML and low-signal, not a core-topic venue."
   },
   "STAI-X/2027/Conference": {
    "archived": false,
@@ -11752,6 +11858,111 @@
    "website": "https://lotus.kuee.kyoto-u.ac.jp/WAT/WAT2026/",
    "why": "Shared-task system-description track inherits the MT workshop's adjacent verdict."
   },
+  "aclweb.org/ACL/2027/Workshop/FinNLP": {
+   "archived": false,
+   "first_seen": "2026-12-08",
+   "invitations": [
+    {
+     "cdate": 1796581816846,
+     "duedate": 1808567940000,
+     "expdate": 1808569740000,
+     "id": "aclweb.org/ACL/2027/Workshop/FinNLP/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "ACL 2027 Workshop FinNLP",
+   "title": "The 12th Workshop on Financial Technology and Natural Language Processing",
+   "verdict": "no",
+   "website": "https://sigfintech.github.io/finnlp2027/",
+   "why": "Financial NLP is explicitly a 'no' calibration example despite the ACL host."
+  },
+  "aclweb.org/ACL/2027/Workshop/FinNLP_ARR_Commitment": {
+   "archived": false,
+   "first_seen": "2026-12-08",
+   "invitations": [
+    {
+     "cdate": 1796581829046,
+     "duedate": 1810987140000,
+     "expdate": 1810988940000,
+     "id": "aclweb.org/ACL/2027/Workshop/FinNLP_ARR_Commitment/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "ACL 2027 Workshop FinNLP ARR Commitment",
+   "title": "The 12th Workshop on Financial Technology and Natural Language Processing (ARR Commitment)",
+   "verdict": "no",
+   "website": "https://sigfintech.github.io/finnlp2027/",
+   "why": "ARR-commitment track of FinNLP, which gets the same 'no' verdict as the workshop's finance topic."
+  },
+  "aclweb.org/ACL/2027/Workshop/Nakba-NLP": {
+   "archived": false,
+   "first_seen": "2026-12-08",
+   "invitations": [
+    {
+     "cdate": 1796504400000,
+     "duedate": 1807390800000,
+     "expdate": 1807392600000,
+     "id": "aclweb.org/ACL/2027/Workshop/Nakba-NLP/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "Nakba-NLP 2027",
+   "title": "The 3rd International Workshop on Nakba Narratives as Language Resources",
+   "verdict": "no",
+   "website": "https://sina.birzeit.edu/nakba-nlp/2027/",
+   "why": "Language-resource/digital-humanities workshop on historical narratives, outside Harry's ML-methods fields."
+  },
+  "aclweb.org/ACL/2027/Workshop/ParaCL": {
+   "archived": false,
+   "first_seen": "2026-12-08",
+   "invitations": [
+    {
+     "cdate": 1796630400000,
+     "duedate": 1808654340000,
+     "expdate": 1808656140000,
+     "id": "aclweb.org/ACL/2027/Workshop/ParaCL/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "ParaCL 2027",
+   "title": "ParaCL 2027: Paralinguistic Understanding and Generation",
+   "verdict": "adjacent",
+   "website": "https://paracl.org/",
+   "why": "Speech/paralinguistics workshop at ACL; speech topics at top venues are adjacent, not a core bullet."
+  },
+  "aclweb.org/ACL/2027/Workshop/ParaCL_ARR_Commitment": {
+   "archived": false,
+   "first_seen": "2026-12-08",
+   "invitations": [
+    {
+     "cdate": 1796630400000,
+     "duedate": 1811937540000,
+     "expdate": 1811939340000,
+     "id": "aclweb.org/ACL/2027/Workshop/ParaCL_ARR_Commitment/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "ParaCL 2027 ARR",
+   "title": "ParaCL 2027: Paralinguistic Understanding and Generation (ARR)",
+   "verdict": "adjacent",
+   "website": "https://paracl.org/",
+   "why": "ARR-commitment track of ParaCL, same adjacent verdict as the paralinguistics workshop topic."
+  },
   "aclweb.org/ACL/ARR/2026/October": {
    "archived": true,
    "first_seen": "2026-09-29",
@@ -12111,6 +12322,27 @@
    "verdict": "adjacent",
    "website": "https://rbd-workshop.github.io/",
    "why": "ARR-commitment track of the same applied agent-retrieval workshop, so it gets the same adjacent verdict."
+  },
+  "aclweb.org/NAACL/2027/Workshop/W-NUT": {
+   "archived": false,
+   "first_seen": "2026-12-08",
+   "invitations": [
+    {
+     "cdate": 1796472494500,
+     "duedate": 1801915200000,
+     "expdate": 1801917000000,
+     "id": "aclweb.org/NAACL/2027/Workshop/W-NUT/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "W-NUT 2027",
+   "title": "The 12th Workshop on Natural User-generated Text",
+   "verdict": "adjacent",
+   "website": "https://noisy-text.github.io/2027/",
+   "why": "General NLP workshop on noisy user-generated text at NAACL; topic hits no core bullet."
   },
   "acmmm.org/ACMMM/2026/Workshop/RichMediaGAI": {
    "archived": true,
@@ -13063,8 +13295,8 @@
    "invitations": [
     {
      "cdate": 1795199400000,
-     "duedate": 1799238540000,
-     "expdate": 1799240340000,
+     "duedate": 1800707340000,
+     "expdate": 1800709140000,
      "id": "coling-iccl.org/COLING/2027/Workshop/CRAFT/-/Submission",
      "kind": "Submission"
     }
@@ -13777,6 +14009,27 @@
    "website": "https://argmining-org.github.io/2027/",
    "why": "Non-archival track of ArgMining takes the workshop's verdict: argumentation theory is no-listed."
   },
+  "eacl.org/EACL/2027/Workshop/ArgMining_Shared-Task_PART": {
+   "archived": false,
+   "first_seen": "2026-12-08",
+   "invitations": [
+    {
+     "cdate": 1796598000000,
+     "duedate": 1798804740000,
+     "expdate": 1798806540000,
+     "id": "eacl.org/EACL/2027/Workshop/ArgMining_Shared-Task_PART/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "PART 2027",
+   "title": "Parameterized Argumentative Reasoning Task (PART) @ The 14th Workshop on Argument Mining and Reasoning",
+   "verdict": "no",
+   "website": "https://argpart.github.io/",
+   "why": "Argument-mining shared task; argumentation venues are an explicit 'no' and the task is not LLM calibration/eval/interp."
+  },
   "eacl.org/EACL/2027/Workshop/CHOMPS": {
    "archived": false,
    "first_seen": "2026-10-20",
@@ -14326,6 +14579,27 @@
    "website": "https://icsdweb.aegean.gr/aegeanrbtcs/airodyssey/",
    "why": "Regional AI and robotics conference, which the profile lists as adjacent, never core."
   },
+  "ieee.org/ISBI/2027/Workshop/MCA": {
+   "archived": false,
+   "first_seen": "2026-12-08",
+   "invitations": [
+    {
+     "cdate": 1796677200000,
+     "duedate": 1801051140000,
+     "expdate": 1801052940000,
+     "id": "ieee.org/ISBI/2027/Workshop/MCA/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "ISBI 2027 MCA",
+   "title": "ISBI 2027 Workshop on Multimodal Clinical Agents",
+   "verdict": "adjacent",
+   "website": "https://clinicalmultimodalaiagents.github.io/",
+   "why": "Clinical (medical-imaging) agents are an applied 'agents as setting' domain, adjacent not core."
+  },
   "ifaamas.org/AAMAS/2027/AAAI_Track": {
    "archived": false,
    "first_seen": "2026-11-11",
@@ -14430,6 +14704,48 @@
    "verdict": "adjacent",
    "website": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
    "why": "Doctoral consortium (mentorship track) at AAMAS, which the profile lists as adjacent \u2014 agents as setting, not agent evaluation/oversight."
+  },
+  "ifaamas.org/AAMAS/2027/Workshop/ALA": {
+   "archived": false,
+   "first_seen": "2026-12-08",
+   "invitations": [
+    {
+     "cdate": 1796630400000,
+     "duedate": 1800878340000,
+     "expdate": 1800880140000,
+     "id": "ifaamas.org/AAMAS/2027/Workshop/ALA/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "ALA 2027",
+   "title": "Adaptive and Learning Agents Workshop at AAMAS 2027",
+   "verdict": "adjacent",
+   "website": "https://ala2027.github.io/",
+   "why": "General adaptive/learning-agents workshop at AAMAS; agents are the setting, not agent evaluation or oversight."
+  },
+  "ifaamas.org/AAMAS/2027/Workshop/LM4GR": {
+   "archived": false,
+   "first_seen": "2026-12-08",
+   "invitations": [
+    {
+     "cdate": 1796688000000,
+     "duedate": 1802044740000,
+     "expdate": 1802046540000,
+     "id": "ifaamas.org/AAMAS/2027/Workshop/LM4GR/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "LM4GR",
+   "title": "Workshop on Language Models for Goal Recognition",
+   "verdict": "adjacent",
+   "website": "https://lm4gr.github.io/",
+   "why": "Applies LMs to the planning-style goal-recognition task rather than evaluating or interpreting LLM agent behavior."
   },
   "ifaamas.org/AAMAS/2027/Workshop/NEXUS": {
    "archived": false,
@@ -14687,7 +15003,7 @@
    "why": "Regional broad machine-intelligence conference \u2014 regional AI/ML conferences are adjacent by rule, not core."
   },
   "musiml.org/MusIML/2026/CCIS_Proceedings": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-22",
    "invitations": [
     {
