@@ -1,7 +1,7 @@
 {
  "backfill_date": "2026-08-16",
  "last_digest": "2026-12-07",
- "last_run": "2026-12-08T23:58:45.549357+00:00",
+ "last_run": "2026-12-10T04:00:07.750497+00:00",
  "profile_hash": "f01f3e2ff8231e1303801c524d67178454951acca6ac7eae3b40862a70f544f1",
  "venues": {
   "-Agora/COVID-19": {
@@ -89,7 +89,7 @@
    "why": "Agentic AI applied to education is an application domain (applied-agent territory), not alignment, interpretability, or agent evaluation."
   },
   "AAAI.org/2027/Bridge/AIMedHealth": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-03",
    "invitations": [
     {
@@ -302,7 +302,7 @@
    "why": "Homogenization and its social impacts is society-facing with only a pluralism/agents flavor, not squarely alignment or evaluation of AI systems, so the borderline resolves to adjacent."
   },
   "AAAI.org/2027/Bridge/STEPS": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-25",
    "invitations": [
     {
@@ -344,7 +344,7 @@
    "why": "Continual-learning bridge co-located with AAAI; general ML topic, not alignment/interp/agent-eval, like the continual-learning-for-agents example."
   },
   "AAAI.org/2027/Bridge/TGA": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-10",
    "invitations": [
     {
@@ -2404,13 +2404,13 @@
    "why": "Broad new AI-for-science/applications conference, not a core-bullet topic or flagship main track."
   },
   "AIAL/Symposium/2026": {
-   "archived": true,
-   "first_seen": "2026-10-17",
+   "archived": false,
+   "first_seen": "2026-12-10",
    "invitations": [
     {
-     "cdate": 1787436000000,
-     "duedate": 1793397600000,
-     "expdate": 1793399400000,
+     "cdate": 1796853600000,
+     "duedate": 1797026400000,
+     "expdate": 1797028200000,
      "id": "AIAL/Symposium/2026/-/Submission",
      "kind": "Submission"
     }
@@ -4094,6 +4094,27 @@
    "verdict": "no",
    "website": "https://7eseiaconference.lneg.pt/",
    "why": "Green energy conference with no ML angle."
+  },
+  "ESSLLI.eu/2027/Student_Session": {
+   "archived": false,
+   "first_seen": "2026-12-10",
+   "invitations": [
+    {
+     "cdate": 1796860800000,
+     "duedate": 1804719540000,
+     "expdate": 1804721340000,
+     "id": "ESSLLI.eu/2027/Student_Session/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "ESSLLI 2027 StuS",
+   "title": "Student Session - 38th European Summer School in Logic, Language and Information",
+   "verdict": "no",
+   "website": "https://2027.esslli.eu",
+   "why": "Logic/formal-linguistics summer-school student session \u2014 pure linguistics/logic theory without an ML-methods angle."
   },
   "FASL/2027/Conference": {
    "archived": false,
@@ -6247,7 +6268,7 @@
    "why": "Workshop-proposals call at a multimedia processing and retrieval conference \u2014 broad ML/IR, outside the core topics."
   },
   "IEEE.org/MiTA/2027/Conference": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-08",
    "invitations": [
     {
@@ -6387,7 +6408,8 @@
    "issue": 149,
    "prestige": 2,
    "reminded": [
-    "T-7"
+    "T-7",
+    "T-2"
    ],
    "subtitle": "AdvML-Frontiers-SaTML 2027",
    "title": "AdvML-Frontiers @ SaTML: Human-Centered Trustworthy Machine Learning",
@@ -7197,7 +7219,7 @@
    "why": "ML-systems main conference; established but not in the flagship main-track list and systems is not a core topic."
   },
   "NACIL/2027/Conference": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-09-01",
    "invitations": [
     {
@@ -10881,7 +10903,7 @@
    "why": "RISC-V hardware/systems with no ML angle, explicitly excluded."
   },
   "SSFAM.org/Prix_de_These/2027": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-08",
    "invitations": [
     {
@@ -13689,7 +13711,7 @@
    "why": "AI-driven control/estimation for robotics is robotics-with-ML application work at a regional conference, not any core bullet."
   },
   "cpaior.org/CPAIOR/2027/Conference": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-09-28",
    "invitations": [
     {
@@ -14579,6 +14601,27 @@
    "website": "https://dtur-hri.github.io/workshop2027",
    "why": "Robot transparency/understandability at HRI is a trustworthy-X application-domain design workshop, not interpretability or evaluation of AI systems themselves."
   },
+  "humanrobotinteraction.org/HRI/2027/Workshop/DCP": {
+   "archived": false,
+   "first_seen": "2026-12-10",
+   "invitations": [
+    {
+     "cdate": 1796828400000,
+     "duedate": 1799938800000,
+     "expdate": 1799940600000,
+     "id": "humanrobotinteraction.org/HRI/2027/Workshop/DCP/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "DCP-HRI",
+   "title": "The 2nd Workshop on Designing Conditional Participation for Human-Robot Interaction",
+   "verdict": "no",
+   "website": "https://sites.google.com/view/dcp-hri/",
+   "why": "HRI interaction-design workshop is pure HCI/robotics design with no foundation-model or ML-methods angle."
+  },
   "humanrobotinteraction.org/HRI/2027/Workshop/XR4HRI": {
    "archived": false,
    "first_seen": "2026-12-01",
@@ -14768,14 +14811,35 @@
    "website": "https://ala2027.github.io/",
    "why": "General adaptive/learning-agents workshop at AAMAS; agents are the setting, not agent evaluation or oversight."
   },
-  "ifaamas.org/AAMAS/2027/Workshop/LM4GR": {
-   "archived": true,
-   "first_seen": "2026-12-08",
+  "ifaamas.org/AAMAS/2027/Workshop/ASI": {
+   "archived": false,
+   "first_seen": "2026-12-10",
    "invitations": [
     {
-     "cdate": 1796688000000,
-     "duedate": 1802044740000,
-     "expdate": 1802046540000,
+     "cdate": 1796817600000,
+     "duedate": 1800878340000,
+     "expdate": 1800880140000,
+     "id": "ifaamas.org/AAMAS/2027/Workshop/ASI/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "ASI",
+   "title": "The 8th International Workshop on Agents for Societal Impact",
+   "verdict": "adjacent",
+   "website": "https://panosd.eu/asi2027/",
+   "why": "Applied agents-for-social-good workshop \u2014 agents are the setting, not evaluation/oversight of agent behavior."
+  },
+  "ifaamas.org/AAMAS/2027/Workshop/LM4GR": {
+   "archived": false,
+   "first_seen": "2026-12-10",
+   "invitations": [
+    {
+     "cdate": 1796774400000,
+     "duedate": 1802174340000,
+     "expdate": 1802176140000,
      "id": "ifaamas.org/AAMAS/2027/Workshop/LM4GR/-/Submission",
      "kind": "Submission"
     }
@@ -14789,14 +14853,35 @@
    "website": "https://lm4gr.github.io/",
    "why": "Applies LMs to the planning-style goal-recognition task rather than evaluating or interpreting LLM agent behavior."
   },
+  "ifaamas.org/AAMAS/2027/Workshop/MABS": {
+   "archived": false,
+   "first_seen": "2026-12-10",
+   "invitations": [
+    {
+     "cdate": 1796817600000,
+     "duedate": 1800896340000,
+     "expdate": 1800898140000,
+     "id": "ifaamas.org/AAMAS/2027/Workshop/MABS/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "MABS 2027",
+   "title": "28th International Workshop on Multi-Agent-Based Simulation (MABS 2027)",
+   "verdict": "adjacent",
+   "website": "https://mabsworkshop.github.io",
+   "why": "Multi-agent social simulation is an applied-agents topic, explicitly adjacent, not agent evaluation or interpretability."
+  },
   "ifaamas.org/AAMAS/2027/Workshop/NEXUS": {
    "archived": false,
    "first_seen": "2026-12-05",
    "invitations": [
     {
      "cdate": 1796472000000,
-     "duedate": 1800792000000,
-     "expdate": 1800793800000,
+     "duedate": 1800878340000,
+     "expdate": 1800880140000,
      "id": "ifaamas.org/AAMAS/2027/Workshop/NEXUS/-/Submission",
      "kind": "Submission"
     }
@@ -17066,8 +17151,8 @@
    "invitations": [
     {
      "cdate": 1794024000000,
-     "duedate": 1797652800000,
-     "expdate": 1797654600000,
+     "duedate": 1797937200000,
+     "expdate": 1797939000000,
      "id": "umass.edu/University_of_Massachusetts/2027/FASAL/-/Submission",
      "kind": "Submission"
     }
