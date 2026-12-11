@@ -1,7 +1,7 @@
 {
  "backfill_date": "2026-08-16",
  "last_digest": "2026-12-07",
- "last_run": "2026-12-10T04:00:07.750497+00:00",
+ "last_run": "2026-12-11T06:29:43.759765+00:00",
  "profile_hash": "f01f3e2ff8231e1303801c524d67178454951acca6ac7eae3b40862a70f544f1",
  "venues": {
   "-Agora/COVID-19": {
@@ -1492,7 +1492,8 @@
    "issue": 154,
    "prestige": 2,
    "reminded": [
-    "T-7"
+    "T-7",
+    "T-2"
    ],
    "subtitle": "UniJudge @ ACM TRUST 2027",
    "title": "The First Workshop on Universal Judges",
@@ -2320,7 +2321,7 @@
    "why": "Efficient/trustworthy-ML-for-communities application venue, not safety/interp of AI itself."
   },
   "ADSAI/2027/Conference": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-20",
    "invitations": [
     {
@@ -2703,8 +2704,8 @@
    "invitations": [
     {
      "cdate": 1793919600000,
-     "duedate": 1796986800000,
-     "expdate": 1796988600000,
+     "duedate": 1798110000000,
+     "expdate": 1798111800000,
      "id": "ATALA.org/EMMenTAL/2027/Conference/-/Submission",
      "kind": "Submission"
     }
@@ -6528,8 +6529,8 @@
    "invitations": [
     {
      "cdate": 1790287200000,
-     "duedate": 1796914800000,
-     "expdate": 1796916600000,
+     "duedate": 1797087600000,
+     "expdate": 1797089400000,
      "id": "ISNN/2027/Symposium/-/Submission",
      "kind": "Submission"
     }
@@ -11176,7 +11177,7 @@
    "why": "Corpus-based contrastive and translation studies \u2014 pure linguistics."
   },
   "ULaval.ca/2026/IFT-7030_MLSP": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-13",
    "invitations": [
     {
@@ -11289,8 +11290,8 @@
    "invitations": [
     {
      "cdate": 1794268800000,
-     "duedate": 1796947140000,
-     "expdate": 1796948940000,
+     "duedate": 1798761540000,
+     "expdate": 1798763340000,
      "id": "WCMNM/2027/Conference/-/Submission",
      "kind": "Submission"
     }
@@ -12026,6 +12027,48 @@
    "verdict": "adjacent",
    "website": "https://paracl.org/",
    "why": "ARR-commitment track of ParaCL, same adjacent verdict as the paralinguistics workshop topic."
+  },
+  "aclweb.org/ACL/2027/Workshop/SIGTURK": {
+   "archived": false,
+   "first_seen": "2026-12-11",
+   "invitations": [
+    {
+     "cdate": 1796903940000,
+     "duedate": 1808999940000,
+     "expdate": 1809001740000,
+     "id": "aclweb.org/ACL/2027/Workshop/SIGTURK/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "SIGTURK 2027",
+   "title": "The Third Meeting of the ACL Special Interest Group on Turkic Languages",
+   "verdict": "adjacent",
+   "website": "https://sigturk.github.io/workshops/2027/",
+   "why": "Turkic-language multilingual NLP workshop at ACL \u2014 general NLP topic, not a core bullet."
+  },
+  "aclweb.org/ACL/2027/Workshop/SIGTURK_ARR_Commitment": {
+   "archived": false,
+   "first_seen": "2026-12-11",
+   "invitations": [
+    {
+     "cdate": 1796903940000,
+     "duedate": 1810209540000,
+     "expdate": 1810211340000,
+     "id": "aclweb.org/ACL/2027/Workshop/SIGTURK_ARR_Commitment/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "SIGTURK 2027",
+   "title": "The Third Meeting of the ACL Special Interest Group on Turkic Languages",
+   "verdict": "adjacent",
+   "website": "https://sigturk.github.io/workshops/2027/",
+   "why": "ARR-commitment track of the same Turkic-language NLP workshop, so it inherits the adjacent verdict."
   },
   "aclweb.org/ACL/ARR/2026/October": {
    "archived": true,
@@ -13422,8 +13465,8 @@
    "invitations": [
     {
      "cdate": 1795953600000,
-     "duedate": 1800014400000,
-     "expdate": 1800016200000,
+     "duedate": 1802952000000,
+     "expdate": 1802953800000,
      "id": "coling-iccl.org/COLING/2027/Workshop/FLoRes_ARR_Commitment/-/Submission",
      "kind": "Submission"
     }
@@ -13520,6 +13563,27 @@
    "verdict": "adjacent",
    "website": "https://www.mellm.org/index.html",
    "why": "ARR-commitment track of the multilinguality workshop, same general-NLP topic as the main workshop."
+  },
+  "coling-iccl.org/COLING/2027/Workshop/NLP4Ecology": {
+   "archived": false,
+   "first_seen": "2026-12-11",
+   "invitations": [
+    {
+     "cdate": 1796765400000,
+     "duedate": 1799841540000,
+     "expdate": 1799843340000,
+     "id": "coling-iccl.org/COLING/2027/Workshop/NLP4Ecology/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "NLP4Ecology 2027",
+   "title": "The 3rd Workshop on Ecology, Environment, and Natural Language Processing",
+   "verdict": "no",
+   "website": "https://nlp4ecology2027.di.unito.it/",
+   "why": "Domain-applied NLP for ecology/environment, same genre as Legal NLP/FinNLP which are excluded."
   },
   "coling-iccl.org/COLING/2027/Workshop/SIGTYP": {
    "archived": false,
@@ -13974,8 +14038,8 @@
    "invitations": [
     {
      "cdate": 1794873600000,
-     "duedate": 1797422400000,
-     "expdate": 1797424200000,
+     "duedate": 1797595200000,
+     "expdate": 1797597000000,
      "id": "eacl.org/EACL/2027/Workshop/AfricaNLP/-/Submission",
      "kind": "Submission"
     }
@@ -14142,8 +14206,8 @@
    "invitations": [
     {
      "cdate": 1794783654700,
-     "duedate": 1797422340000,
-     "expdate": 1797424140000,
+     "duedate": 1798027140000,
+     "expdate": 1798028940000,
      "id": "eacl.org/EACL/2027/Workshop/Field_Matters/-/Submission",
      "kind": "Submission"
     }
@@ -14691,8 +14755,8 @@
    "invitations": [
     {
      "cdate": 1794398400000,
-     "duedate": 1797033600000,
-     "expdate": 1797035400000,
+     "duedate": 1797076800000,
+     "expdate": 1797078600000,
      "id": "ifaamas.org/AAMAS/2027/AAAI_Track/-/Submission",
      "kind": "Submission"
     }
@@ -14832,6 +14896,27 @@
    "website": "https://panosd.eu/asi2027/",
    "why": "Applied agents-for-social-good workshop \u2014 agents are the setting, not evaluation/oversight of agent behavior."
   },
+  "ifaamas.org/AAMAS/2027/Workshop/CLaRAMAS": {
+   "archived": false,
+   "first_seen": "2026-12-11",
+   "invitations": [
+    {
+     "cdate": 1796845954400,
+     "duedate": 1800698460000,
+     "expdate": 1800700260000,
+     "id": "ifaamas.org/AAMAS/2027/Workshop/CLaRAMAS/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "CLaRAMAS 2027",
+   "title": "2nd International Workshop on Causal Learning and Reasoning in Agents and Multiagent Systems",
+   "verdict": "adjacent",
+   "website": "https://claramas-workshop.github.io/claramas2027/",
+   "why": "Causal learning/reasoning in multiagent systems \u2014 agents are the setting, not LLM agent evaluation or interpretability."
+  },
   "ifaamas.org/AAMAS/2027/Workshop/LM4GR": {
    "archived": false,
    "first_seen": "2026-12-10",
@@ -14858,9 +14943,9 @@
    "first_seen": "2026-12-10",
    "invitations": [
     {
-     "cdate": 1796817600000,
-     "duedate": 1800896340000,
-     "expdate": 1800898140000,
+     "cdate": 1796904000000,
+     "duedate": 1800921540000,
+     "expdate": 1800923340000,
      "id": "ifaamas.org/AAMAS/2027/Workshop/MABS/-/Submission",
      "kind": "Submission"
     }
