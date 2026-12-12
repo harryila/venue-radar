@@ -1,7 +1,7 @@
 {
  "backfill_date": "2026-08-16",
  "last_digest": "2026-12-07",
- "last_run": "2026-12-11T06:29:43.759765+00:00",
+ "last_run": "2026-12-12T06:27:05.846002+00:00",
  "profile_hash": "f01f3e2ff8231e1303801c524d67178454951acca6ac7eae3b40862a70f544f1",
  "venues": {
   "-Agora/COVID-19": {
@@ -457,8 +457,8 @@
    "invitations": [
     {
      "cdate": 1792728000000,
-     "duedate": 1796990340000,
-     "expdate": 1796992140000,
+     "duedate": 1797076740000,
+     "expdate": 1797078540000,
      "id": "AAAI.org/2027/Workshop/AI4Research/-/Submission",
      "kind": "Submission"
     }
@@ -2405,7 +2405,7 @@
    "why": "Broad new AI-for-science/applications conference, not a core-bullet topic or flagship main track."
   },
   "AIAL/Symposium/2026": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-10",
    "invitations": [
     {
@@ -4101,9 +4101,9 @@
    "first_seen": "2026-12-10",
    "invitations": [
     {
-     "cdate": 1796860800000,
-     "duedate": 1804719540000,
-     "expdate": 1804721340000,
+     "cdate": 1796998620000,
+     "duedate": 1803941940000,
+     "expdate": 1803943740000,
      "id": "ESSLLI.eu/2027/Student_Session/-/Submission",
      "kind": "Submission"
     }
@@ -4308,6 +4308,27 @@
    "verdict": "adjacent",
    "website": "https://hi-paris.github.io/HiPARIS-Student-Conference-on-AI/",
    "why": "General student AI conference \u2014 SRW/regional category, adjacent by rule."
+  },
+  "HiPEAC.net/2027/Workshop/APEX-AI": {
+   "archived": false,
+   "first_seen": "2026-12-12",
+   "invitations": [
+    {
+     "cdate": 1794697200000,
+     "duedate": 1797202800000,
+     "expdate": 1797204600000,
+     "id": "HiPEAC.net/2027/Workshop/APEX-AI/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "APEX-AI",
+   "title": "1st Workshop on Approximate, Low-Precision, Sparsity, and Efficient AI Execution from Training to Deployment",
+   "verdict": "adjacent",
+   "website": "https://apexai-workshop.github.io/",
+   "why": "Efficient/low-precision AI execution workshop at an architecture conference is efficient-DL systems work, hitting no core bullet (not alignment, interp, agent eval, or a flagship main track)."
   },
   "HiPEAC.net/2027/Workshop/DASIP": {
    "archived": true,
@@ -6395,7 +6416,7 @@
    "why": "IEEE speech/language-technology venue (journal presentation track) \u2014 speech is explicitly adjacent, not a core bullet."
   },
   "IEEE.org/SaTML/2027/Workshop/AdvML-Frontiers": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-21",
    "invitations": [
     {
@@ -6529,8 +6550,8 @@
    "invitations": [
     {
      "cdate": 1790287200000,
-     "duedate": 1797087600000,
-     "expdate": 1797089400000,
+     "duedate": 1797346800000,
+     "expdate": 1797348600000,
      "id": "ISNN/2027/Symposium/-/Submission",
      "kind": "Submission"
     }
@@ -6691,6 +6712,27 @@
    "website": "https://kdd2027.kdd.org/",
    "why": "Applied/industry data-science track at KDD \u2014 industry tracks and data-infrastructure topics are explicitly adjacent, and KDD is not in the core main-track list."
   },
+  "KDD.org/2027/Datasets_and_Benchmarks_Track_Cycle_2": {
+   "archived": false,
+   "first_seen": "2026-12-12",
+   "invitations": [
+    {
+     "cdate": 1796990460000,
+     "duedate": 1800359940000,
+     "expdate": 1800361740000,
+     "id": "KDD.org/2027/Datasets_and_Benchmarks_Track_Cycle_2/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "KDD D&B Track 2027 C2",
+   "title": "KDD 2027 Datasets and Benchmarks Track (Cycle 2)",
+   "verdict": "adjacent",
+   "website": "https://kdd2027.kdd.org/",
+   "why": "Datasets-and-benchmarks track at KDD matches the profile's explicitly adjacent datasets/benchmarks category, and KDD is not among the listed core main-track conferences."
+  },
   "KDD.org/2027/Research_Track_Cycle_2": {
    "archived": false,
    "first_seen": "2026-12-08",
@@ -6839,13 +6881,13 @@
    "why": "Learning-and-optimal-control ML workshop, outside the alignment/interp/agent-eval core bullets."
   },
   "MBZUAI.ac.ae/Fall_2026/CBIO7401": {
-   "archived": true,
-   "first_seen": "2026-11-04",
+   "archived": false,
+   "first_seen": "2026-12-12",
    "invitations": [
     {
      "cdate": 1792915200000,
-     "duedate": 1794484800000,
-     "expdate": 1794486600000,
+     "duedate": 1797335940000,
+     "expdate": 1797337740000,
      "id": "MBZUAI.ac.ae/Fall_2026/CBIO7401/-/Submission",
      "kind": "Submission"
     }
@@ -7409,13 +7451,13 @@
    "why": "Education track, not a main research track \u2014 tutorial/education tracks are adjacent."
   },
   "NeurIPS.cc/2026/Workshop/A2NetOps": {
-   "archived": true,
-   "first_seen": "2026-09-28",
+   "archived": false,
+   "first_seen": "2026-12-12",
    "invitations": [
     {
      "cdate": 1790312400000,
-     "duedate": 1793591940000,
-     "expdate": 1793593740000,
+     "duedate": 1797911940000,
+     "expdate": 1797913740000,
      "id": "NeurIPS.cc/2026/Workshop/A2NetOps/-/Submission",
      "kind": "Submission"
     }
@@ -10376,13 +10418,13 @@
    "why": "Data analysis and smart applications for cyber-physical systems \u2014 peripheral applied-ML venue, adjacent on the tie-break."
   },
   "SEPLN.org/2027/78_March": {
-   "archived": true,
-   "first_seen": "2026-10-06",
+   "archived": false,
+   "first_seen": "2026-12-12",
    "invitations": [
     {
      "cdate": 1791266400000,
-     "duedate": 1795838340000,
-     "expdate": 1795840140000,
+     "duedate": 1797141540000,
+     "expdate": 1797143340000,
      "id": "SEPLN.org/2027/78_March/-/Submission",
      "kind": "Submission"
     }
