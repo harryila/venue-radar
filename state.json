@@ -1,7 +1,7 @@
 {
  "backfill_date": "2026-08-16",
  "last_digest": "2026-12-15",
- "last_run": "2026-12-16T06:25:28.384108+00:00",
+ "last_run": "2026-12-16T21:37:28.862017+00:00",
  "profile_hash": "f01f3e2ff8231e1303801c524d67178454951acca6ac7eae3b40862a70f544f1",
  "venues": {
   "-Agora/COVID-19": {
@@ -1696,8 +1696,8 @@
    "invitations": [
     {
      "cdate": 1793487600000,
-     "duedate": 1797454800000,
-     "expdate": 1797456600000,
+     "duedate": 1797595140000,
+     "expdate": 1797596940000,
      "id": "ACM.org/TheWebConf/2027/Resource_Papers/-/Submission",
      "kind": "Submission"
     }
@@ -3140,7 +3140,7 @@
    "why": "General parsimony/sparsity ML conference outside the core bullets, and this is a rising-stars/mentorship-style track, which is adjacent by rule."
   },
   "CPAL.cc/2027/Tutorial_Track": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-12",
    "invitations": [
     {
@@ -4372,6 +4372,27 @@
    "website": "https://gac2027.phil.hhu.de/",
    "why": "Grammar and corpus linguistics \u2014 pure linguistics, explicit no."
   },
+  "HAIC.cc/2027/Conference": {
+   "archived": false,
+   "first_seen": "2026-12-16",
+   "invitations": [
+    {
+     "cdate": 1797418740000,
+     "duedate": 1801223940000,
+     "expdate": 1801225740000,
+     "id": "HAIC.cc/2027/Conference/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "HAIC 2027",
+   "title": "The 1st Human\u2013AI Interaction Conference",
+   "verdict": "adjacent",
+   "website": "https://haic.cc/",
+   "why": "Brand-new general human\u2013AI interaction conference \u2014 HCI-flavored, not alignment/safety/interp/agent-eval itself, and not a flagship main track."
+  },
   "HKUST.edu/2026/SCW": {
    "archived": true,
    "first_seen": "2026-10-09",
@@ -4820,7 +4841,7 @@
    "why": "Agent safety and security workshop \u2014 hits the agent safety/oversight core bullet and is an explicit core calibration example (Agents in the Wild: Safety)."
   },
   "ICLR.cc/2027/Workshop/F3ML": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-15",
    "invitations": [
     {
@@ -4839,6 +4860,27 @@
    "verdict": "adjacent",
    "website": "https://formulationsforthefuture.github.io/",
    "why": "ML theory about LLMs at a top venue, but theory is not a core bullet (not LLMs' own math reasoning \u00e0 la MATH-AI)."
+  },
+  "ICLR.cc/2027/Workshop/SpaVLE": {
+   "archived": false,
+   "first_seen": "2026-12-16",
+   "invitations": [
+    {
+     "cdate": 1797422340000,
+     "duedate": 1800964740000,
+     "expdate": 1800966540000,
+     "id": "ICLR.cc/2027/Workshop/SpaVLE/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "SpaVLE 2027",
+   "title": "ICLR 2027 Workshop on Space in Vision, Language, and Embodied AI",
+   "verdict": "adjacent",
+   "website": "https://spavle-iclr-2027.github.io/",
+   "why": "ICLR workshop on spatial reasoning in vision/language/embodied AI \u2014 vision/embodied foundation-model topic, hits no core bullet, and being at a top venue isn't enough."
   },
   "ICLR.cc/2027/Workshop_Proposals": {
    "archived": true,
@@ -7498,8 +7540,8 @@
    "invitations": [
     {
      "cdate": 1792904400000,
-     "duedate": 1797656340000,
-     "expdate": 1797658140000,
+     "duedate": 1799128740000,
+     "expdate": 1799130540000,
      "id": "NASSLLI/2027/Summer_School/-/Submission",
      "kind": "Submission"
     }
@@ -11261,7 +11303,7 @@
    "why": "RISC-V hardware/systems with no ML angle, explicitly excluded."
   },
   "SSFAM.org/Prix_de_These/2027": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-13",
    "invitations": [
     {
@@ -14200,8 +14242,8 @@
    "invitations": [
     {
      "cdate": 1794767400000,
-     "duedate": 1797791400000,
-     "expdate": 1797793200000,
+     "duedate": 1797917340000,
+     "expdate": 1797919140000,
      "id": "controlsociety.org/ICC/2027/Workshop/RAS/-/Submission",
      "kind": "Submission"
     }
@@ -14369,7 +14411,7 @@
    "why": "EACL industry track \u2014 the profile makes only main tracks core and explicitly lists industry tracks as adjacent."
   },
   "eacl.org/EACL/2027/SRW": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-08-16",
    "invitations": [
     {
@@ -14432,7 +14474,7 @@
    "why": "Pre-submission mentorship program \u2014 mentorship programs are explicitly adjacent in the profile."
   },
   "eacl.org/EACL/2027/SilkRoadNLP": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-10",
    "invitations": [
     {
@@ -14516,7 +14558,7 @@
    "why": "ARR-commitment track for African-language NLP, a multilingual/regional topic outside the core bullets."
   },
   "eacl.org/EACL/2027/Workshop/ArgMining": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-24",
    "invitations": [
     {
@@ -14691,8 +14733,8 @@
    "invitations": [
     {
      "cdate": 1794783600000,
-     "duedate": 1797595140000,
-     "expdate": 1797596940000,
+     "duedate": 1797508740000,
+     "expdate": 1797510540000,
      "id": "eacl.org/EACL/2027/Workshop/LInDA/-/Submission",
      "kind": "Submission"
     }
@@ -14770,7 +14812,7 @@
    "why": "ARR-commitment track of LoResLM; same multilingual/low-resource topic, same adjacent verdict."
   },
   "eacl.org/EACL/2027/Workshop/MWE": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-30",
    "invitations": [
     {
@@ -15361,7 +15403,7 @@
    "why": "Causal learning/reasoning in multiagent systems \u2014 agents are the setting, not LLM agent evaluation or interpretability."
   },
   "ifaamas.org/AAMAS/2027/Workshop/EMAS": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-15",
    "invitations": [
     {
