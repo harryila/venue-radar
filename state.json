@@ -1,7 +1,7 @@
 {
  "backfill_date": "2026-08-16",
  "last_digest": "2026-12-15",
- "last_run": "2026-12-15T10:42:05.118358+00:00",
+ "last_run": "2026-12-16T06:25:28.384108+00:00",
  "profile_hash": "f01f3e2ff8231e1303801c524d67178454951acca6ac7eae3b40862a70f544f1",
  "venues": {
   "-Agora/COVID-19": {
@@ -47,7 +47,7 @@
    "why": "Established 3D-vision conference; vision without his interp/agents/eval focus is adjacent at most."
   },
   "AAAI.org/2027/Bridge/AI-Health": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-13",
    "invitations": [
     {
@@ -344,7 +344,7 @@
    "why": "Continual-learning bridge co-located with AAAI; general ML topic, not alignment/interp/agent-eval, like the continual-learning-for-agents example."
   },
   "AAAI.org/2027/Bridge/TGA": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-15",
    "invitations": [
     {
@@ -618,6 +618,27 @@
    "verdict": "adjacent",
    "website": "https://agriai-workshop.github.io/aaai2027/",
    "why": "Applied AI-for-agriculture workshop \u2014 geospatial/remote-sensing flavored, which his background makes adjacent but never core."
+  },
+  "AAAI.org/2027/Workshop/BioAI_Together": {
+   "archived": false,
+   "first_seen": "2026-12-16",
+   "invitations": [
+    {
+     "cdate": 1797343200000,
+     "duedate": 1799495940000,
+     "expdate": 1799497740000,
+     "id": "AAAI.org/2027/Workshop/BioAI_Together/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "BioAI Together AAAI 2027",
+   "title": "AAAI 2027 Community Activity: Biomedical AI Together - Mentoring and Collaboration Across Disciplines",
+   "verdict": "adjacent",
+   "website": "https://biomedical-ai-together.github.io",
+   "why": "Biomedical-AI mentoring/community activity \u2014 mentorship programs are adjacent by rule and biomedical application domains are never core."
   },
   "AAAI.org/2027/Workshop/DAI": {
    "archived": true,
@@ -1246,6 +1267,27 @@
    "website": "https://acm-bcb.org/",
    "why": "Bioinformatics and health-informatics conference whose own topic is computational biology, i.e., medicine/biology rather than ML methods for LLMs."
   },
+  "ACM.org/CHI/2027/Workshop/EvalScience": {
+   "archived": false,
+   "first_seen": "2026-12-16",
+   "invitations": [
+    {
+     "cdate": 1797336000000,
+     "duedate": 1802433540000,
+     "expdate": 1802435340000,
+     "id": "ACM.org/CHI/2027/Workshop/EvalScience/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": 164,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "CHI 2027 EvalScience Workshop",
+   "title": "CHI 2027 Workshop on Instantiating Professional Knowledge Work for AI Agents",
+   "verdict": "core",
+   "website": "https://evalscience.org/chi-2027-workshop/",
+   "why": "EvalScience workshop on instantiating professional knowledge work as evaluations of AI agents hits the agent-evaluation core bullet (evaluating LLM agent behavior) at a reputable host."
+  },
   "ACM.org/CIKM/2026/Workshop/EARL": {
    "archived": true,
    "first_seen": "2026-08-16",
@@ -1476,6 +1518,27 @@
    "verdict": "adjacent",
    "website": "https://mentalmodelsofai.com/",
    "why": "HCI-angle workshop on human mental models of AI, not technical interp/eval of AI systems."
+  },
+  "ACM.org/SIGIR/2027/Conference": {
+   "archived": false,
+   "first_seen": "2026-12-16",
+   "invitations": [
+    {
+     "cdate": 1797332400000,
+     "duedate": 1800014400000,
+     "expdate": 1800016200000,
+     "id": "ACM.org/SIGIR/2027/Conference/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "SIGIR 2027",
+   "title": "The 50th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+   "verdict": "adjacent",
+   "website": "https://sigir2027.org/",
+   "why": "Established IR main conference, but SIGIR is not on the core flagship list and information retrieval is not a core topic."
   },
   "ACM.org/STOC/2027/Symposium": {
    "archived": true,
@@ -4164,9 +4227,9 @@
    "first_seen": "2026-12-10",
    "invitations": [
     {
-     "cdate": 1797235200000,
-     "duedate": 1803938340000,
-     "expdate": 1803940140000,
+     "cdate": 1797231600000,
+     "duedate": 1803941940000,
+     "expdate": 1803943740000,
      "id": "ESSLLI.eu/2027/Student_Session/-/Submission",
      "kind": "Submission"
     }
@@ -5175,6 +5238,27 @@
    "verdict": "no",
    "website": "https://lab-rococo-sapienza.github.io/hsr2026/",
    "why": "Humanoid soccer robotics workshop with no foundation-model or LLM angle."
+  },
+  "IEEE.org/ICAD/2027/Workshop/SAFE": {
+   "archived": false,
+   "first_seen": "2026-12-16",
+   "invitations": [
+    {
+     "cdate": 1797397200000,
+     "duedate": 1801457940000,
+     "expdate": 1801459740000,
+     "id": "IEEE.org/ICAD/2027/Workshop/SAFE/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "SAFE-ICAD",
+   "title": "Synthetic & Adversarial ForEnsics (ICAD AI Assurance Track)",
+   "verdict": "adjacent",
+   "website": "https://www.safeworkshop.org/",
+   "why": "Synthetic-media and adversarial forensics (detecting AI-generated content) is trustworthy-application ML, not evaluation/interpretability of AI systems themselves, at a low-signal IEEE host."
   },
   "IEEE.org/ICDE/2027/Workshop/URGENT": {
    "archived": false,
@@ -6416,13 +6500,13 @@
    "why": "Workshop-proposals call at a multimedia processing and retrieval conference \u2014 broad ML/IR, outside the core topics."
   },
   "IEEE.org/MiTA/2027/Conference": {
-   "archived": true,
-   "first_seen": "2026-12-08",
+   "archived": false,
+   "first_seen": "2026-12-16",
    "invitations": [
     {
      "cdate": 1785859200000,
-     "duedate": 1796785140000,
-     "expdate": 1796786940000,
+     "duedate": 1798167540000,
+     "expdate": 1798169340000,
      "id": "IEEE.org/MiTA/2027/Conference/-/Submission",
      "kind": "Submission"
     }
@@ -6676,8 +6760,8 @@
    "invitations": [
     {
      "cdate": 1790319780000,
-     "duedate": 1797433200000,
-     "expdate": 1797435000000,
+     "duedate": 1797519600000,
+     "expdate": 1797521400000,
      "id": "ISNN/2027/Symposium/-/Submission",
      "kind": "Submission"
     }
@@ -7007,7 +7091,7 @@
    "why": "Learning-and-optimal-control ML workshop, outside the alignment/interp/agent-eval core bullets."
   },
   "MBZUAI.ac.ae/Fall_2026/CBIO7401": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-12",
    "invitations": [
     {
@@ -14607,8 +14691,8 @@
    "invitations": [
     {
      "cdate": 1794783600000,
-     "duedate": 1797422340000,
-     "expdate": 1797424140000,
+     "duedate": 1797595140000,
+     "expdate": 1797596940000,
      "id": "eacl.org/EACL/2027/Workshop/LInDA/-/Submission",
      "kind": "Submission"
     }
@@ -16371,6 +16455,27 @@
    "website": "https://roboticsconference.org/",
    "why": "Top robotics conference \u2014 robotics with at most a foundation-model angle is adjacent, not a core alignment/interp/agent-eval topic."
   },
+  "roboticsfoundation.org/RSS/2027/Workshop/Pioneers": {
+   "archived": false,
+   "first_seen": "2026-12-16",
+   "invitations": [
+    {
+     "cdate": 1797336000000,
+     "duedate": 1800964740000,
+     "expdate": 1800966540000,
+     "id": "roboticsfoundation.org/RSS/2027/Workshop/Pioneers/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "RSS Pioneers 2027",
+   "title": "Robotics: Science and Systems - Pioneers Workshop 2027",
+   "verdict": "no",
+   "website": "https://pioneers.roboticsconference.org/",
+   "why": "Pure-robotics early-career/mentoring workshop with no foundation-model or LLM angle, clearly outside his fields."
+  },
   "ronin-institute.org/SOIS/2026": {
    "archived": true,
    "first_seen": "2026-08-16",
@@ -16393,7 +16498,7 @@
    "why": "A general independent-scholarship program with no ML/NLP topic at all."
   },
   "saltconf.github.io/SALT/2027": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-12",
    "invitations": [
     {
