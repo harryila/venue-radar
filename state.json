@@ -1,7 +1,7 @@
 {
  "backfill_date": "2026-08-16",
  "last_digest": "2026-12-15",
- "last_run": "2026-12-16T21:37:28.862017+00:00",
+ "last_run": "2026-12-17T18:16:46.634310+00:00",
  "profile_hash": "f01f3e2ff8231e1303801c524d67178454951acca6ac7eae3b40862a70f544f1",
  "venues": {
   "-Agora/COVID-19": {
@@ -1267,6 +1267,48 @@
    "website": "https://acm-bcb.org/",
    "why": "Bioinformatics and health-informatics conference whose own topic is computational biology, i.e., medicine/biology rather than ML methods for LLMs."
   },
+  "ACM.org/CHI/2027/Workshop/AI_Disclosure": {
+   "archived": false,
+   "first_seen": "2026-12-17",
+   "invitations": [
+    {
+     "cdate": 1797483600000,
+     "duedate": 1802433540000,
+     "expdate": 1802435340000,
+     "id": "ACM.org/CHI/2027/Workshop/AI_Disclosure/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "CHI 2027 Workshop on AI Disclosure",
+   "title": "CHI 2027 Workshop: Should I Say I Used AI? Social Norms, Stigma, and the Stakes of Disclosure",
+   "verdict": "no",
+   "website": "https://chi27-ai-disclosure.vercel.app",
+   "why": "HCI workshop on social norms and stigma around disclosing AI use \u2014 pure HCI/social-science, not alignment, interpretability, or evaluation of AI systems themselves."
+  },
+  "ACM.org/CHI/2027/Workshop/BiAlign": {
+   "archived": false,
+   "first_seen": "2026-12-17",
+   "invitations": [
+    {
+     "cdate": 1797494400000,
+     "duedate": 1802433540000,
+     "expdate": 1802435340000,
+     "id": "ACM.org/CHI/2027/Workshop/BiAlign/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": 165,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "CHI 2027 BiAlign workshop",
+   "title": "CHI 2027 Workshop: Dynamic Human-Agent Alignment: Designing, Evaluating and Evolving Co-adaptation in Human-Agent Coupled System Over Time",
+   "verdict": "core",
+   "website": "https://bialign.org/chi2027",
+   "why": "Workshop's own topic is dynamic human-agent alignment and evaluating co-adaptation over time, matching the alignment/oversight core bullet and the 'Dynamic Alignment in Human-AI Systems' core example."
+  },
   "ACM.org/CHI/2027/Workshop/EvalScience": {
    "archived": false,
    "first_seen": "2026-12-16",
@@ -1287,6 +1329,48 @@
    "verdict": "core",
    "website": "https://evalscience.org/chi-2027-workshop/",
    "why": "EvalScience workshop on instantiating professional knowledge work as evaluations of AI agents hits the agent-evaluation core bullet (evaluating LLM agent behavior) at a reputable host."
+  },
+  "ACM.org/CHI/2027/Workshop/Human_Spatial_Experience": {
+   "archived": false,
+   "first_seen": "2026-12-17",
+   "invitations": [
+    {
+     "cdate": 1797508800000,
+     "duedate": 1802433540000,
+     "expdate": 1802435340000,
+     "id": "ACM.org/CHI/2027/Workshop/Human_Spatial_Experience/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "Human Spatial Experience CHI 2027",
+   "title": "CHI 2027 Workshop on Embedding Human Spatial Experience in Architectural Design Tools",
+   "verdict": "no",
+   "website": "https://human-spatial-experience.github.io/",
+   "why": "Architectural design tools and human spatial experience \u2014 pure HCI/design with no ML-methods angle."
+  },
+  "ACM.org/CHI/2027/Workshop/ProDox": {
+   "archived": false,
+   "first_seen": "2026-12-17",
+   "invitations": [
+    {
+     "cdate": 1797494400000,
+     "duedate": 1802174340000,
+     "expdate": 1802176140000,
+     "id": "ACM.org/CHI/2027/Workshop/ProDox/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "ProDox at CHI 2027",
+   "title": "The Proactivity Paradox: Rethinking Initiative, Agency, and Control in Human\u2013AI Interactions \u2014 CHI 2027 Workshop",
+   "verdict": "adjacent",
+   "website": "https://proactivity-paradox.github.io/",
+   "why": "HCI workshop on initiative, agency, and control in human-AI interaction \u2014 touches agent control but from an interaction-design lens, so agents are the setting rather than agent evaluation/oversight as the research question."
   },
   "ACM.org/CIKM/2026/Workshop/EARL": {
    "archived": true,
@@ -4373,7 +4457,7 @@
    "why": "Grammar and corpus linguistics \u2014 pure linguistics, explicit no."
   },
   "HAIC.cc/2027/Conference": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-16",
    "invitations": [
     {
@@ -4841,11 +4925,11 @@
    "why": "Agent safety and security workshop \u2014 hits the agent safety/oversight core bullet and is an explicit core calibration example (Agents in the Wild: Safety)."
   },
   "ICLR.cc/2027/Workshop/F3ML": {
-   "archived": true,
-   "first_seen": "2026-12-15",
+   "archived": false,
+   "first_seen": "2026-12-17",
    "invitations": [
     {
-     "cdate": 1797321600000,
+     "cdate": 1797494400000,
      "duedate": 1801569540000,
      "expdate": 1801571340000,
      "id": "ICLR.cc/2027/Workshop/F3ML/-/Submission",
@@ -6797,7 +6881,7 @@
    "why": "Regional computational-linguistics/NLP meeting \u2014 general NLP at a national venue, not a core alignment/interp/agent-eval topic."
   },
   "ISNN/2027/Symposium": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-08",
    "invitations": [
     {
@@ -10565,13 +10649,13 @@
    "why": "Institutional general-AI tech day \u2014 regional, low-signal general AI/ML event."
   },
   "POLEVAL.pl/2026/Workshop": {
-   "archived": true,
-   "first_seen": "2026-12-01",
+   "archived": false,
+   "first_seen": "2026-12-17",
    "invitations": [
     {
-     "cdate": 1796076000000,
-     "duedate": 1797285600000,
-     "expdate": 1797287400000,
+     "cdate": 1797516000000,
+     "duedate": 1799186400000,
+     "expdate": 1799188200000,
      "id": "POLEVAL.pl/2026/Workshop/-/Submission",
      "kind": "Submission"
     }
@@ -10754,7 +10838,7 @@
    "why": "Data analysis and smart applications for cyber-physical systems \u2014 peripheral applied-ML venue, adjacent on the tie-break."
   },
   "SEPLN.org/2027/78_March": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-15",
    "invitations": [
     {
@@ -11238,6 +11322,27 @@
    "verdict": "adjacent",
    "website": "https://lc4workshop.github.io/",
    "why": "Low-resource cross-lingual/cross-modal NLP \u2014 multilingual-style workshop, adjacent per profile."
+  },
+  "SPELLL.org/2027/Workshop/Regional-FAKE": {
+   "archived": false,
+   "first_seen": "2026-12-17",
+   "invitations": [
+    {
+     "cdate": 1797474600000,
+     "duedate": 1799605740000,
+     "expdate": 1799607540000,
+     "id": "SPELLL.org/2027/Workshop/Regional-FAKE/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "Regional-FAKE 2027",
+   "title": "Sixth Workshop on Fake News Detection in Low-Resource Languages",
+   "verdict": "no",
+   "website": "https://spelll.org/2027/workshop.html#TIMELINES-FOR-WORKSHOP-PROPOSALS",
+   "why": "Fake-news detection in low-resource languages is domain-applied social NLP at a regional host, matching the Legal NLP/FinNLP 'no' pattern rather than any core bullet."
   },
   "SPELLL.org/2027/Workshop_Proposals": {
    "archived": true,
@@ -13921,6 +14026,27 @@
    "website": "https://fata-workshop.github.io/#about",
    "why": "Community-based, socially aware NLP \u2014 the social-NLP cluster the profile calibrates as no (Gender Bias in NLP example)."
   },
+  "coling-iccl.org/COLING/2027/Workshop/FATA_ARR_Commitment": {
+   "archived": false,
+   "first_seen": "2026-12-17",
+   "invitations": [
+    {
+     "cdate": 1797426000000,
+     "duedate": 1802437200000,
+     "expdate": 1802439000000,
+     "id": "coling-iccl.org/COLING/2027/Workshop/FATA_ARR_Commitment/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "FATA",
+   "title": "FATA: 1st Workshop on Community-Based and Socially Aware Approaches to Natural Language Processing",
+   "verdict": "no",
+   "website": "https://fata-workshop.github.io/#about",
+   "why": "ARR-commitment track of a community-based, socially aware NLP workshop \u2014 social/DEI-flavored NLP like the Gender Bias/Widening NLP 'no' examples, not alignment, interpretability, or agent evaluation."
+  },
   "coling-iccl.org/COLING/2027/Workshop/FLoRes": {
    "archived": false,
    "first_seen": "2026-11-29",
@@ -14626,8 +14752,8 @@
    "invitations": [
     {
      "cdate": 1796598000000,
-     "duedate": 1798804740000,
-     "expdate": 1798806540000,
+     "duedate": 1799063940000,
+     "expdate": 1799065740000,
      "id": "eacl.org/EACL/2027/Workshop/ArgMining_Shared-Task_PART/-/Submission",
      "kind": "Submission"
     }
@@ -14728,7 +14854,7 @@
    "why": "ARR-commitment track on NLP applications to field linguistics \u2014 applied NLP, not eval/interp/alignment of AI systems."
   },
   "eacl.org/EACL/2027/Workshop/LInDA": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-16",
    "invitations": [
     {
