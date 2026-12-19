@@ -1,7 +1,7 @@
 {
  "backfill_date": "2026-08-16",
  "last_digest": "2026-12-15",
- "last_run": "2026-12-18T18:01:16.833385+00:00",
+ "last_run": "2026-12-19T17:30:04.049445+00:00",
  "profile_hash": "f01f3e2ff8231e1303801c524d67178454951acca6ac7eae3b40862a70f544f1",
  "venues": {
   " NoDaLiDa/2027/ARR_Commitment": {
@@ -944,7 +944,7 @@
    "why": "Multisensory foundation-model workshop \u2014 general multimodal ML at a top venue, no core bullet."
   },
   "AAAI.org/2027/Workshop/MultiRobust": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-09",
    "invitations": [
     {
@@ -1688,7 +1688,7 @@
    "why": "Pure theory of computing unrelated to ML \u2014 explicitly a no."
   },
   "ACM.org/TRUST/2027/Workshop/UniJudge": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-13",
    "invitations": [
     {
@@ -5639,7 +5639,7 @@
    "why": "Arts-and-robotics workshop with no ML/LLM or foundation-model angle, outside his fields."
   },
   "IEEE.org/ICRA/2027/Community_Building_Day": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-20",
    "invitations": [
     {
@@ -6928,8 +6928,8 @@
    "invitations": [
     {
      "cdate": 1790319780000,
-     "duedate": 1797692400000,
-     "expdate": 1797694200000,
+     "duedate": 1798297200000,
+     "expdate": 1798299000000,
      "id": "ISNN/2027/Symposium/-/Submission",
      "kind": "Submission"
     }
@@ -7640,13 +7640,13 @@
    "why": "ML-systems main conference; established but not in the flagship main-track list and systems is not a core topic."
   },
   "NACIL/2027/Conference": {
-   "archived": true,
-   "first_seen": "2026-12-13",
+   "archived": false,
+   "first_seen": "2026-12-19",
    "invitations": [
     {
      "cdate": 1786953600000,
-     "duedate": 1797235140000,
-     "expdate": 1797236940000,
+     "duedate": 1797839940000,
+     "expdate": 1797841740000,
      "id": "NACIL/2027/Conference/-/Submission",
      "kind": "Submission"
     }
@@ -11282,7 +11282,7 @@
    "why": "Regional Swedish language-technology conference \u2014 regional NLP is adjacent by rule."
   },
   "SPELLL.org/2026/Tutorial": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-07",
    "invitations": [
     {
@@ -13903,7 +13903,7 @@
    "why": "Industry tracks are explicitly adjacent by profile rule, as with the EACL Industry Track example."
   },
   "coling-iccl.org/COLING/2027/System_Demo": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-30",
    "invitations": [
     {
