@@ -1,7 +1,7 @@
 {
  "backfill_date": "2026-08-16",
  "last_digest": "2026-12-15",
- "last_run": "2026-12-19T17:30:04.049445+00:00",
+ "last_run": "2026-12-20T17:39:32.617320+00:00",
  "profile_hash": "f01f3e2ff8231e1303801c524d67178454951acca6ac7eae3b40862a70f544f1",
  "venues": {
   " NoDaLiDa/2027/ARR_Commitment": {
@@ -3418,8 +3418,8 @@
    "invitations": [
     {
      "cdate": 1790798400000,
-     "duedate": 1797764400000,
-     "expdate": 1797766200000,
+     "duedate": 1797850800000,
+     "expdate": 1797852600000,
      "id": "DASE-AI/2026/-/Submission",
      "kind": "Submission"
     }
@@ -14686,13 +14686,13 @@
    "why": "Pre-submission mentorship program \u2014 mentorship programs are explicitly adjacent in the profile."
   },
   "eacl.org/EACL/2027/SilkRoadNLP": {
-   "archived": true,
-   "first_seen": "2026-10-10",
+   "archived": false,
+   "first_seen": "2026-12-20",
    "invitations": [
     {
      "cdate": 1791324000000,
-     "duedate": 1797422340000,
-     "expdate": 1797424140000,
+     "duedate": 1797940740000,
+     "expdate": 1797942540000,
      "id": "eacl.org/EACL/2027/SilkRoadNLP/-/Submission",
      "kind": "Submission"
     }
@@ -14891,7 +14891,8 @@
    "issue": 146,
    "prestige": 1,
    "reminded": [
-    "T-7"
+    "T-7",
+    "T-2"
    ],
    "subtitle": "Second Workshop on CHOMPS @ EACL 2027 - ARR Commitment",
    "title": "Second Workshop on Confabulation, Hallucinations, & Overgeneration in Multilingual & Precision-critical Scenarios - EACL 2027 - ARR Commitment",
@@ -15574,6 +15575,27 @@
    "website": "https://ala2027.github.io/",
    "why": "General adaptive/learning-agents workshop at AAMAS; agents are the setting, not agent evaluation or oversight."
   },
+  "ifaamas.org/AAMAS/2027/Workshop/ARMS": {
+   "archived": false,
+   "first_seen": "2026-12-20",
+   "invitations": [
+    {
+     "cdate": 1797721200000,
+     "duedate": 1801483140000,
+     "expdate": 1801484940000,
+     "id": "ifaamas.org/AAMAS/2027/Workshop/ARMS/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "ARMS 2027",
+   "title": "Autonomous Robots and Multirobot Systems",
+   "verdict": "adjacent",
+   "website": "https://arms2027.di.unimi.it/",
+   "why": "Robotics/multirobot-systems workshop at AAMAS \u2014 an applied agents setting, which the profile marks adjacent, not agent evaluation/interpretability/safety."
+  },
   "ifaamas.org/AAMAS/2027/Workshop/ASI": {
    "archived": false,
    "first_seen": "2026-12-10",
@@ -15856,8 +15878,8 @@
    "invitations": [
     {
      "cdate": 1793491200000,
-     "duedate": 1797811140000,
-     "expdate": 1797812940000,
+     "duedate": 1797883140000,
+     "expdate": 1800059340000,
      "id": "mathai.club/MathAI/2027/Conference/-/Submission",
      "kind": "Submission"
     }
@@ -17909,7 +17931,7 @@
    "why": "Computer vision for waste monitoring \u2014 applied environmental-sensing vision, not a core topic."
   },
   "tsinghua.edu.cn/THU/2026/Fall/CoDL": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-04",
    "invitations": [
     {
