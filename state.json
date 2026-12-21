@@ -1,7 +1,7 @@
 {
  "backfill_date": "2026-08-16",
- "last_digest": "2026-12-15",
- "last_run": "2026-12-20T17:39:32.617320+00:00",
+ "last_digest": "2026-12-21",
+ "last_run": "2026-12-21T21:36:51.648213+00:00",
  "profile_hash": "f01f3e2ff8231e1303801c524d67178454951acca6ac7eae3b40862a70f544f1",
  "venues": {
   " NoDaLiDa/2027/ARR_Commitment": {
@@ -921,6 +921,27 @@
    "verdict": "adjacent",
    "website": "https://med-wm.github.io/aaai27-mwm/",
    "why": "Medical world models is an applied ML-for-medicine topic, not alignment/interp/agent-eval of AI systems themselves."
+  },
+  "AAAI.org/2027/Workshop/MIRAI": {
+   "archived": false,
+   "first_seen": "2026-12-21",
+   "invitations": [
+    {
+     "cdate": 1797566755000,
+     "duedate": 1799064000000,
+     "expdate": 1799065800000,
+     "id": "AAAI.org/2027/Workshop/MIRAI/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": 167,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "MIRAI 2027",
+   "title": "MIRAI: Mechanistic Interpretability for Robust AI Alignment",
+   "verdict": "core",
+   "website": "https://mirai-align.github.io/",
+   "why": "Workshop's own topic is mechanistic interpretability for AI alignment, directly hitting the alignment/safety/interpretability core bullet at an AAAI host."
   },
   "AAAI.org/2027/Workshop/MakingSense": {
    "archived": true,
@@ -3182,7 +3203,7 @@
    "why": "Regional biometric-recognition (vision) conference with no core-topic overlap."
   },
   "CLUG-EVAS/2026/Workshop": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-18",
    "invitations": [
     {
@@ -3313,8 +3334,8 @@
    "invitations": [
     {
      "cdate": 1796770800000,
-     "duedate": 1797807600000,
-     "expdate": 1797809400000,
+     "duedate": 1797893940000,
+     "expdate": 1797895740000,
      "id": "CUNI.cz/2027/LPS/-/Submission",
      "kind": "Submission"
     }
@@ -3413,7 +3434,7 @@
    "why": "General ML-theory workshop at a regional Danish conference."
   },
   "DASE-AI/2026": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-01",
    "invitations": [
     {
@@ -4499,13 +4520,13 @@
    "why": "Grammar and corpus linguistics \u2014 pure linguistics, explicit no."
   },
   "HAIC.cc/2027/Conference": {
-   "archived": true,
-   "first_seen": "2026-12-16",
+   "archived": false,
+   "first_seen": "2026-12-21",
    "invitations": [
     {
-     "cdate": 1797418740000,
-     "duedate": 1801223940000,
-     "expdate": 1801225740000,
+     "cdate": 1797850740000,
+     "duedate": 1800619140000,
+     "expdate": 1800620940000,
      "id": "HAIC.cc/2027/Conference/-/Submission",
      "kind": "Submission"
     }
@@ -4966,6 +4987,48 @@
    "website": "https://agentwild-workshop.github.io/iclr2027/",
    "why": "Agent safety and security workshop \u2014 hits the agent safety/oversight core bullet and is an explicit core calibration example (Agents in the Wild: Safety)."
   },
+  "ICLR.cc/2027/Workshop/Agentic_AI_in_Finance": {
+   "archived": false,
+   "first_seen": "2026-12-21",
+   "invitations": [
+    {
+     "cdate": 1797854340000,
+     "duedate": 1801569540000,
+     "expdate": 1801571340000,
+     "id": "ICLR.cc/2027/Workshop/Agentic_AI_in_Finance/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "ICLR 2027 Workshop on Agentic AI in Finance",
+   "title": "ICLR 2027 Workshop on Agentic AI in Finance",
+   "verdict": "adjacent",
+   "website": "https://sites.google.com/view/iclr2027-agentic-finance/home",
+   "why": "Applied agent workshop where finance is the setting, not evaluation/oversight of agent behavior itself."
+  },
+  "ICLR.cc/2027/Workshop/BEAM": {
+   "archived": false,
+   "first_seen": "2026-12-21",
+   "invitations": [
+    {
+     "cdate": 1797753600000,
+     "duedate": 1801468800000,
+     "expdate": 1801470600000,
+     "id": "ICLR.cc/2027/Workshop/BEAM/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "ICLR 2027 Workshop BEAM",
+   "title": "Mind, Body and Soul: Biomedical Brain Science Meets AI and Embodied Intelligence",
+   "verdict": "adjacent",
+   "website": "https://beam-workshop.github.io/beam-workshop-2027/",
+   "why": "NeuroAI/biomedical-brain-science-meets-AI workshop at ICLR; ML-flavored but not alignment, interpretability of AI systems, or agent evaluation."
+  },
   "ICLR.cc/2027/Workshop/F3ML": {
    "archived": false,
    "first_seen": "2026-12-17",
@@ -4986,6 +5049,69 @@
    "verdict": "adjacent",
    "website": "https://formulationsforthefuture.github.io/",
    "why": "ML theory about LLMs at a top venue, but theory is not a core bullet (not LLMs' own math reasoning \u00e0 la MATH-AI)."
+  },
+  "ICLR.cc/2027/Workshop/Goldilocks": {
+   "archived": false,
+   "first_seen": "2026-12-21",
+   "invitations": [
+    {
+     "cdate": 1796126400000,
+     "duedate": 1801569540000,
+     "expdate": 1801571340000,
+     "id": "ICLR.cc/2027/Workshop/Goldilocks/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "GoldilocksICLR2027",
+   "title": "ICLR 2027 Goldilocks Workshop",
+   "verdict": "adjacent",
+   "website": "https://goldilocks-workshop.github.io/",
+   "why": "ICLR workshop whose title/page give no evidence of a core topic (alignment, interp, agent eval), so it stays a general top-venue ML workshop."
+  },
+  "ICLR.cc/2027/Workshop/HAI": {
+   "archived": false,
+   "first_seen": "2026-12-21",
+   "invitations": [
+    {
+     "cdate": 1797854400000,
+     "duedate": 1800705540000,
+     "expdate": 1800707340000,
+     "id": "ICLR.cc/2027/Workshop/HAI/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": 168,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "ICLR 2027 Workshop HAI",
+   "title": "How Agents Investigate: Evaluating Inquiry, Evidence, and Reasoning under Deception",
+   "verdict": "core",
+   "website": "https://how-agents-investigate.github.io/",
+   "why": "Evaluating agent inquiry, evidence use, and reasoning under deception is evaluation of LLM agent behavior and reasoning under uncertainty \u2014 core bullet 2."
+  },
+  "ICLR.cc/2027/Workshop/SafeVoiceAgents": {
+   "archived": false,
+   "first_seen": "2026-12-21",
+   "invitations": [
+    {
+     "cdate": 1797746400000,
+     "duedate": 1800964740000,
+     "expdate": 1800966540000,
+     "id": "ICLR.cc/2027/Workshop/SafeVoiceAgents/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "ICLR 2027 Workshop SafeVoiceAgents",
+   "title": "SafeVoiceAgents: Safety, Alignment, and Privacy When AI Listens and Speaks",
+   "verdict": "adjacent",
+   "website": "https://safevoiceagents.com/iclr-2027",
+   "why": "'Safety/alignment of X' where X is the voice/audio application domain, which the profile explicitly marks adjacent despite the safety wording."
   },
   "ICLR.cc/2027/Workshop/SpaVLE": {
    "archived": false,
@@ -7640,7 +7766,7 @@
    "why": "ML-systems main conference; established but not in the flagship main-track list and systems is not a core topic."
   },
   "NACIL/2027/Conference": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-19",
    "invitations": [
     {
@@ -10585,6 +10711,27 @@
    "website": "https://divvungiellatekno.github.io/giellalt.uit.no/events/2027-cg/",
    "why": "Rule-based constraint-grammar/FST tooling \u2014 linguistics methods without an ML angle, like the morphosyntax no-examples."
   },
+  "NoDaLiDa/2027/Workshop/CuReLM": {
+   "archived": false,
+   "first_seen": "2026-12-21",
+   "invitations": [
+    {
+     "cdate": 1797590072000,
+     "duedate": 1805198340000,
+     "expdate": 1805200140000,
+     "id": "NoDaLiDa/2027/Workshop/CuReLM/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "CuReLM 2027",
+   "title": "First Workshop on Cultural Reasoning in Language Models",
+   "verdict": "adjacent",
+   "website": "https://culturalreasoning.github.io/curelm-2027/",
+   "why": "Cultural reasoning in LMs is a general LLM/NLP capability topic, not calibration/eval/interp per the core bullets, at a regional Nordic host."
+  },
   "NoDaLiDa/2027/Workshop/DRIFT": {
    "archived": false,
    "first_seen": "2026-12-15",
@@ -11686,8 +11833,8 @@
    "invitations": [
     {
      "cdate": 1792040400000,
-     "duedate": 1798001940000,
-     "expdate": 1798003740000,
+     "duedate": 1798606740000,
+     "expdate": 1798608540000,
      "id": "TUplus/2027/Workshop/-/Submission",
      "kind": "Submission"
     }
@@ -14454,8 +14601,8 @@
    "invitations": [
     {
      "cdate": 1794767400000,
-     "duedate": 1797917340000,
-     "expdate": 1797919140000,
+     "duedate": 1798568940000,
+     "expdate": 1798570740000,
      "id": "controlsociety.org/ICC/2027/Workshop/RAS/-/Submission",
      "kind": "Submission"
     }
@@ -15386,6 +15533,27 @@
    "website": "https://sites.google.com/view/dcp-hri/",
    "why": "HRI interaction-design workshop is pure HCI/robotics design with no foundation-model or ML-methods angle."
   },
+  "humanrobotinteraction.org/HRI/2027/Workshop/TATR": {
+   "archived": false,
+   "first_seen": "2026-12-21",
+   "invitations": [
+    {
+     "cdate": 1797807600000,
+     "duedate": 1830340740000,
+     "expdate": 1830342540000,
+     "id": "humanrobotinteraction.org/HRI/2027/Workshop/TATR/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "TATR 2027",
+   "title": "Talking About Talking Robots: Designing and Studying Human-Robot Dialogue Systems",
+   "verdict": "adjacent",
+   "website": "https://talkingabouttalkingrobots.github.io/HRI27/",
+   "why": "Human-robot dialogue systems is robotics/dialogue application work, not agent evaluation or interpretability, so adjacent under the robotics-with-language angle."
+  },
   "humanrobotinteraction.org/HRI/2027/Workshop/XR4HRI": {
    "archived": false,
    "first_seen": "2026-12-01",
@@ -15878,7 +16046,7 @@
    "invitations": [
     {
      "cdate": 1793491200000,
-     "duedate": 1797883140000,
+     "duedate": 1797969540000,
      "expdate": 1800059340000,
      "id": "mathai.club/MathAI/2027/Conference/-/Submission",
      "kind": "Submission"
@@ -16844,8 +17012,8 @@
    "invitations": [
     {
      "cdate": 1792443600000,
-     "duedate": 1797883200000,
-     "expdate": 1797885000000,
+     "duedate": 1797969600000,
+     "expdate": 1797971400000,
      "id": "semantic-actual.ru/APSDA/2027/Conference/-/Submission",
      "kind": "Submission"
     }
