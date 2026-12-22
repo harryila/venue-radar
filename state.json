@@ -1,7 +1,7 @@
 {
  "backfill_date": "2026-08-16",
  "last_digest": "2026-12-21",
- "last_run": "2026-12-21T21:36:51.648213+00:00",
+ "last_run": "2026-12-22T19:51:36.987085+00:00",
  "profile_hash": "f01f3e2ff8231e1303801c524d67178454951acca6ac7eae3b40862a70f544f1",
  "venues": {
   " NoDaLiDa/2027/ARR_Commitment": {
@@ -3266,15 +3266,15 @@
    "why": "Parsimony/sparse-learning conference spotlight track is general ML, not alignment/interp/eval or agent-behavior per core bullets."
   },
   "CPAL.cc/2027/Rising_Stars_Track": {
-   "archived": true,
-   "first_seen": "2026-11-10",
+   "archived": false,
+   "first_seen": "2026-12-22",
    "invitations": [
     {
-     "cdate": 1793890800000,
-     "duedate": 1797595200000,
-     "expdate": 1797597000000,
-     "id": "CPAL.cc/2027/Rising_Stars_Track/-/Submission",
-     "kind": "Submission"
+     "cdate": 1797942682121,
+     "duedate": 1799236740000,
+     "expdate": 1799495940000,
+     "id": "CPAL.cc/2027/Rising_Stars_Track/-/Recommendation_Letter",
+     "kind": "Recommendation_Letter"
     }
    ],
    "issue": null,
@@ -3329,7 +3329,7 @@
    "why": "Canine/animal behavior science with no ML-methods angle \u2014 outside ML/NLP entirely."
   },
   "CUNI.cz/2027/LPS": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-08",
    "invitations": [
     {
@@ -3434,13 +3434,13 @@
    "why": "General ML-theory workshop at a regional Danish conference."
   },
   "DASE-AI/2026": {
-   "archived": true,
-   "first_seen": "2026-10-01",
+   "archived": false,
+   "first_seen": "2026-12-22",
    "invitations": [
     {
      "cdate": 1790798400000,
-     "duedate": 1797850800000,
-     "expdate": 1797852600000,
+     "duedate": 1797976800000,
+     "expdate": 1797978600000,
      "id": "DASE-AI/2026/-/Submission",
      "kind": "Submission"
     }
@@ -4966,6 +4966,26 @@
    "website": "https://iclr.cc/Conferences/2027",
    "why": "ICLR main track, explicitly a core flagship main-track venue in the profile."
   },
+  "ICLR.cc/2027/Workshop/AIF": {
+   "archived": false,
+   "first_seen": "2026-12-22",
+   "invitations": [
+    {
+     "cdate": 1797919200000,
+     "duedate": 1801461600000,
+     "expdate": 1801463400000,
+     "id": "ICLR.cc/2027/Workshop/AIF/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "reminded": [],
+   "subtitle": "ICLR 2027 Workshop AIF",
+   "title": "AI Forgetting: The Intentional and Unintentional Sides of Knowledge Evolution",
+   "verdict": null,
+   "website": "https://ai-forgetting.github.io",
+   "why": ""
+  },
   "ICLR.cc/2027/Workshop/AIWILD": {
    "archived": false,
    "first_seen": "2026-12-15",
@@ -4986,6 +5006,26 @@
    "verdict": "core",
    "website": "https://agentwild-workshop.github.io/iclr2027/",
    "why": "Agent safety and security workshop \u2014 hits the agent safety/oversight core bullet and is an explicit core calibration example (Agents in the Wild: Safety)."
+  },
+  "ICLR.cc/2027/Workshop/APAI": {
+   "archived": false,
+   "first_seen": "2026-12-22",
+   "invitations": [
+    {
+     "cdate": 1797840000000,
+     "duedate": 1801468800000,
+     "expdate": 1801470600000,
+     "id": "ICLR.cc/2027/Workshop/APAI/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "reminded": [],
+   "subtitle": "APAI 2027",
+   "title": "Agentic Physical AI Workshop",
+   "verdict": null,
+   "website": "https://agentic-physical-ai.github.io/",
+   "why": ""
   },
   "ICLR.cc/2027/Workshop/Agentic_AI_in_Finance": {
    "archived": false,
@@ -5091,6 +5131,46 @@
    "verdict": "core",
    "website": "https://how-agents-investigate.github.io/",
    "why": "Evaluating agent inquiry, evidence use, and reasoning under deception is evaluation of LLM agent behavior and reasoning under uncertainty \u2014 core bullet 2."
+  },
+  "ICLR.cc/2027/Workshop/ML4RS_Main_Track": {
+   "archived": false,
+   "first_seen": "2026-12-22",
+   "invitations": [
+    {
+     "cdate": 1797829200000,
+     "duedate": 1801569600000,
+     "expdate": 1801571400000,
+     "id": "ICLR.cc/2027/Workshop/ML4RS_Main_Track/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "reminded": [],
+   "subtitle": "ML4RS @ ICLR 2027 (Main)",
+   "title": "5th ICLR Workshop on Machine Learning for Remote Sensing (Main Track)",
+   "verdict": null,
+   "website": "https://ml-for-rs.github.io/iclr2027/",
+   "why": ""
+  },
+  "ICLR.cc/2027/Workshop/ML4RS_Tiny_Track": {
+   "archived": false,
+   "first_seen": "2026-12-22",
+   "invitations": [
+    {
+     "cdate": 1797829200000,
+     "duedate": 1801569600000,
+     "expdate": 1801571400000,
+     "id": "ICLR.cc/2027/Workshop/ML4RS_Tiny_Track/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "reminded": [],
+   "subtitle": "ML4RS @ ICLR 2027 (Tiny)",
+   "title": "5th ICLR Workshop on Machine Learning for Remote Sensing (Tiny Track)",
+   "verdict": null,
+   "website": "https://ml-for-rs.github.io/iclr2027/",
+   "why": ""
   },
   "ICLR.cc/2027/Workshop/SafeVoiceAgents": {
    "archived": false,
@@ -6730,6 +6810,26 @@
    "website": "https://www.marinerobotics.info/",
    "why": "Marine robotics perception and navigation, outside his fields."
   },
+  "IEEE.org/ISBI/2027/Workshop/VideoAI": {
+   "archived": false,
+   "first_seen": "2026-12-22",
+   "invitations": [
+    {
+     "cdate": 1797483600000,
+     "duedate": 1803877200000,
+     "expdate": 1803879000000,
+     "id": "IEEE.org/ISBI/2027/Workshop/VideoAI/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "reminded": [],
+   "subtitle": "ISBI VideoAI 2027",
+   "title": "ISBI 2nd Workshop on Evaluation of Medical Video AI: From Acquisition to Performance Assessment and Synthetic Video Generation Pipelines",
+   "verdict": null,
+   "website": "https://biomedicalimaging.org/2027/workshops/",
+   "why": ""
+  },
   "IEEE.org/ISMAR/2026/Workshop/XR4HRI": {
    "archived": true,
    "first_seen": "2026-08-19",
@@ -7257,6 +7357,26 @@
    "verdict": "adjacent",
    "website": "https://kdd2027.kdd.org/",
    "why": "KDD main research track is a strong general ML/data-mining venue but not one of the listed flagship main tracks or core topics."
+  },
+  "KDD.org/2027/Workshop_Proposals": {
+   "archived": false,
+   "first_seen": "2026-12-22",
+   "invitations": [
+    {
+     "cdate": 1797854400000,
+     "duedate": 1801569540000,
+     "expdate": 1801571340000,
+     "id": "KDD.org/2027/Workshop_Proposals/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "reminded": [],
+   "subtitle": "KDD 2027 Workshops",
+   "title": "KDD 2027 Workshop Proposal Submission",
+   "verdict": null,
+   "website": "https://kdd2027.kdd.org/",
+   "why": ""
   },
   "KolKom/2026/Conference": {
    "archived": true,
@@ -7976,7 +8096,7 @@
    "why": "Education track, not a main research track \u2014 tutorial/education tracks are adjacent."
   },
   "NeurIPS.cc/2026/Workshop/A2NetOps": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-12",
    "invitations": [
     {
@@ -10816,6 +10936,26 @@
    "website": "",
    "why": "Placeholder preprint portal with a 2050 deadline \u2014 a dormant/placeholder venue, not a real submission target."
   },
+  "OxSAS.org/2027": {
+   "archived": false,
+   "first_seen": "2026-12-22",
+   "invitations": [
+    {
+     "cdate": 1797940800000,
+     "duedate": 1801915200000,
+     "expdate": 1801917000000,
+     "id": "OxSAS.org/2027/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "reminded": [],
+   "subtitle": "OxSAS 2027",
+   "title": "Oxford Workshop on Agent Safety, Alignment and Security 2027",
+   "verdict": null,
+   "website": "https://oxsas.org",
+   "why": ""
+  },
   "PANDA/2026/Symposium": {
    "archived": true,
    "first_seen": "2026-09-27",
@@ -11512,6 +11652,26 @@
    "website": "https://spelll.org/2027/",
    "why": "Low-resource speech/language conference \u2014 multilingual/speech NLP is adjacent, no core bullet hit."
   },
+  "SPELLL.org/2027/Workshop/KG-LitLRL": {
+   "archived": false,
+   "first_seen": "2026-12-22",
+   "invitations": [
+    {
+     "cdate": 1797964200000,
+     "duedate": 1799605740000,
+     "expdate": 1799607540000,
+     "id": "SPELLL.org/2027/Workshop/KG-LitLRL/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "reminded": [],
+   "subtitle": "KG-LitLRL 2027",
+   "title": "Knowledge Graphs for Literary Heritage in Low-Resource Languages using LLMs and Multimodal AI",
+   "verdict": null,
+   "website": "https://kg-litlrl.github.io/",
+   "why": ""
+  },
   "SPELLL.org/2027/Workshop/LC4": {
    "archived": false,
    "first_seen": "2026-12-15",
@@ -11553,6 +11713,26 @@
    "verdict": "no",
    "website": "https://spelll.org/2027/workshop.html#TIMELINES-FOR-WORKSHOP-PROPOSALS",
    "why": "Fake-news detection in low-resource languages is domain-applied social NLP at a regional host, matching the Legal NLP/FinNLP 'no' pattern rather than any core bullet."
+  },
+  "SPELLL.org/2027/Workshop/SLK-LF": {
+   "archived": false,
+   "first_seen": "2026-12-22",
+   "invitations": [
+    {
+     "cdate": 1797845400000,
+     "duedate": 1799566140000,
+     "expdate": 1799567940000,
+     "id": "SPELLL.org/2027/Workshop/SLK-LF/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "reminded": [],
+   "subtitle": "SPELLL2027-SLK-LF",
+   "title": "SPELLL2027-Speech, Language and Knowledge Intelligence for Law and Finance in Low-Resource Languages",
+   "verdict": null,
+   "website": "https://spelll.org/2027",
+   "why": ""
   },
   "SPELLL.org/2027/Workshop_Proposals": {
    "archived": true,
@@ -12928,7 +13108,8 @@
    "issue": 166,
    "prestige": 1,
    "reminded": [
-    "T-7"
+    "T-7",
+    "T-2"
    ],
    "subtitle": "NAACL 2027",
    "title": "The 2027 Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics",
@@ -14728,7 +14909,7 @@
    "why": "EACL demo track \u2014 demos are explicitly adjacent, never core."
   },
   "eacl.org/EACL/2027/INFW": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-11",
    "invitations": [
     {
@@ -14833,7 +15014,7 @@
    "why": "Pre-submission mentorship program \u2014 mentorship programs are explicitly adjacent in the profile."
   },
   "eacl.org/EACL/2027/SilkRoadNLP": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-20",
    "invitations": [
     {
@@ -14854,7 +15035,7 @@
    "why": "Multilingual/regional-language NLP workshop at EACL \u2014 multilingual NLP is explicitly adjacent."
   },
   "eacl.org/EACL/2027/SilkRoadNLP_ARR_Commitment": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-10",
    "invitations": [
     {
@@ -14915,6 +15096,26 @@
    "verdict": "adjacent",
    "website": "https://africanlp.github.io/2027",
    "why": "ARR-commitment track for African-language NLP, a multilingual/regional topic outside the core bullets."
+  },
+  "eacl.org/EACL/2027/Workshop/AfricaNLP_Shared_Task": {
+   "archived": false,
+   "first_seen": "2026-12-22",
+   "invitations": [
+    {
+     "cdate": 1797897600000,
+     "duedate": 1799668860000,
+     "expdate": 1799670660000,
+     "id": "eacl.org/EACL/2027/Workshop/AfricaNLP_Shared_Task/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "reminded": [],
+   "subtitle": "AfriGuard 2027",
+   "title": "AfriGuard: AfricaNLP 2027 Shared Task on Safety and Robust Refusal of Small LLMs in African Languages",
+   "verdict": null,
+   "website": "https://africanlp.github.io/2027/shared-task",
+   "why": ""
   },
   "eacl.org/EACL/2027/Workshop/ArgMining": {
    "archived": true,
@@ -15024,7 +15225,7 @@
    "why": "Hallucination/confabulation/overgeneration workshop is evaluation of LLM failure modes themselves, directly adjacent to his calibration and uncertainty work."
   },
   "eacl.org/EACL/2027/Workshop/CHOMPS_ARR_Commitment": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-20",
    "invitations": [
     {
@@ -15053,8 +15254,8 @@
    "invitations": [
     {
      "cdate": 1794783654700,
-     "duedate": 1798027140000,
-     "expdate": 1798028940000,
+     "duedate": 1798459140000,
+     "expdate": 1798460940000,
      "id": "eacl.org/EACL/2027/Workshop/Field_Matters/-/Submission",
      "kind": "Submission"
     }
@@ -15221,8 +15422,8 @@
    "invitations": [
     {
      "cdate": 1794711600000,
-     "duedate": 1798113540000,
-     "expdate": 1798115340000,
+     "duedate": 1798545540000,
+     "expdate": 1798547340000,
      "id": "eacl.org/EACL/2027/Workshop/MultiDems/-/Submission",
      "kind": "Submission"
     }
@@ -15263,8 +15464,8 @@
    "invitations": [
     {
      "cdate": 1795305600000,
-     "duedate": 1800100740000,
-     "expdate": 1800102540000,
+     "duedate": 1800532740000,
+     "expdate": 1800534540000,
      "id": "eacl.org/EACL/2027/Workshop/MultiDems_Shared_Task/-/Submission",
      "kind": "Submission"
     }
@@ -16046,7 +16247,7 @@
    "invitations": [
     {
      "cdate": 1793491200000,
-     "duedate": 1797969540000,
+     "duedate": 1798025400000,
      "expdate": 1800059340000,
      "id": "mathai.club/MathAI/2027/Conference/-/Submission",
      "kind": "Submission"
@@ -16209,13 +16410,13 @@
    "why": "Popular-arts/humanities conference with no ML connection."
   },
   "purdue.edu/Purdue_University/AI4EdgeBook/2026": {
-   "archived": true,
-   "first_seen": "2026-08-16",
+   "archived": false,
+   "first_seen": "2026-12-22",
    "invitations": [
     {
      "cdate": 1782882000000,
-     "duedate": 1790744400000,
-     "expdate": 1790746200000,
+     "duedate": 1806555600000,
+     "expdate": 1806557400000,
      "id": "purdue.edu/Purdue_University/AI4EdgeBook/2026/-/Submission",
      "kind": "Submission"
     }
@@ -18188,8 +18389,8 @@
    "invitations": [
     {
      "cdate": 1794024000000,
-     "duedate": 1797937200000,
-     "expdate": 1797939000000,
+     "duedate": 1798030800000,
+     "expdate": 1798032600000,
      "id": "umass.edu/University_of_Massachusetts/2027/FASAL/-/Submission",
      "kind": "Submission"
     }
