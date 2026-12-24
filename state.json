@@ -1,7 +1,7 @@
 {
  "backfill_date": "2026-08-16",
  "last_digest": "2026-12-21",
- "last_run": "2026-12-23T19:30:36.669051+00:00",
+ "last_run": "2026-12-24T19:28:01.968838+00:00",
  "profile_hash": "f01f3e2ff8231e1303801c524d67178454951acca6ac7eae3b40862a70f544f1",
  "venues": {
   " NoDaLiDa/2027/ARR_Commitment": {
@@ -281,7 +281,7 @@
    "why": "Previously-published track of the same continual-causality bridge, so same verdict as the workshop's general-ML topic."
   },
   "AAAI.org/2027/Bridge/Data2AgentEx": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-04",
    "invitations": [
     {
@@ -1393,6 +1393,27 @@
    "website": "https://human-spatial-experience.github.io/",
    "why": "Architectural design tools and human spatial experience \u2014 pure HCI/design with no ML-methods angle."
   },
+  "ACM.org/CHI/2027/Workshop/MeMoAI": {
+   "archived": false,
+   "first_seen": "2026-12-24",
+   "invitations": [
+    {
+     "cdate": 1797609875700,
+     "duedate": 1802433540000,
+     "expdate": 1802435340000,
+     "id": "ACM.org/CHI/2027/Workshop/MeMoAI/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "MeMoAI",
+   "title": "Mental Models of AI: Bridging Elicitation Methods and Stochastic Systems",
+   "verdict": "adjacent",
+   "website": "https://mentalmodelsofai.com/chi27",
+   "why": "HCI workshop on humans' mental models of AI and elicitation methods, not interpretability or evaluation of the AI systems themselves."
+  },
   "ACM.org/CHI/2027/Workshop/ProDox": {
    "archived": false,
    "first_seen": "2026-12-17",
@@ -2368,8 +2389,8 @@
    "invitations": [
     {
      "cdate": 1793491200000,
-     "duedate": 1799020800000,
-     "expdate": 1799022600000,
+     "duedate": 1799625600000,
+     "expdate": 1799627400000,
      "id": "ACM.org/TheWebConf/2027/Workshop/WASST/-/Submission",
      "kind": "Submission"
     }
@@ -2935,8 +2956,8 @@
    "invitations": [
     {
      "cdate": 1793919600000,
-     "duedate": 1798110000000,
-     "expdate": 1798111800000,
+     "duedate": 1799406000000,
+     "expdate": 1799407800000,
      "id": "ATALA.org/EMMenTAL/2027/Conference/-/Submission",
      "kind": "Submission"
     }
@@ -5072,6 +5093,48 @@
    "verdict": "adjacent",
    "website": "https://beam-workshop.github.io/beam-workshop-2027/",
    "why": "NeuroAI/biomedical-brain-science-meets-AI workshop at ICLR; ML-flavored but not alignment, interpretability of AI systems, or agent evaluation."
+  },
+  "ICLR.cc/2027/Workshop/Beyond_the_Judge": {
+   "archived": false,
+   "first_seen": "2026-12-24",
+   "invitations": [
+    {
+     "cdate": 1798012800000,
+     "duedate": 1801483200000,
+     "expdate": 1801485000000,
+     "id": "ICLR.cc/2027/Workshop/Beyond_the_Judge/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": 172,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "ICLR 2027 Workshop Beyond the Judge",
+   "title": "ICLR 2027 Workshop on Beyond the Judge: Evaluating Long-Horizon and Agentic AI Systems",
+   "verdict": "core",
+   "website": "https://beyond-the-judge.github.io/iclr2027/",
+   "why": "Evaluating long-horizon and agentic AI systems is squarely the core agent-evaluation/oversight bullet (JUDGe/Evaluation-of-Interactive-Agents style), at an ICLR workshop."
+  },
+  "ICLR.cc/2027/Workshop/EconEvals": {
+   "archived": false,
+   "first_seen": "2026-12-24",
+   "invitations": [
+    {
+     "cdate": 1798113600000,
+     "duedate": 1801569540000,
+     "expdate": 1801571340000,
+     "id": "ICLR.cc/2027/Workshop/EconEvals/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "ICLR 2027 Workshop EconEvals",
+   "title": "ICLR 2027 Workshop on Economic Evaluations",
+   "verdict": "adjacent",
+   "website": "https://economicevals.ai",
+   "why": "Evaluation of LLMs/agents through an economics lens is eval-adjacent but domain-scoped, and unclear scope means unsure-between-core-and-adjacent resolves to adjacent."
   },
   "ICLR.cc/2027/Workshop/F3ML": {
    "archived": false,
@@ -11028,6 +11091,27 @@
    "website": "https://next.tongclass.ac.cn/",
    "why": "Institutional general-AI tech day \u2014 regional, low-signal general AI/ML event."
   },
+  "PLATEAU/2027/Workshop": {
+   "archived": false,
+   "first_seen": "2026-12-24",
+   "invitations": [
+    {
+     "cdate": 1797829200000,
+     "duedate": 1800446340000,
+     "expdate": 1800448140000,
+     "id": "PLATEAU/2027/Workshop/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "PLATEAU",
+   "title": "17th Annual PLATEAU Workshop on the Intersection of HCI and PL",
+   "verdict": "no",
+   "website": "https://2027.plateau-workshop.org/",
+   "why": "HCI-and-programming-languages workshop with no ML topic, which the profile lists as pure HCI."
+  },
   "POLEVAL.pl/2026/Workshop": {
    "archived": false,
    "first_seen": "2026-12-17",
@@ -13189,7 +13273,7 @@
    "why": "ARR-commitment track of the industrial-NLP workshop; same adjacent verdict as its topic."
   },
   "aclweb.org/NAACL/2027/Conference": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-18",
    "invitations": [
     {
@@ -14284,7 +14368,7 @@
    "why": "CogSci tutorials/workshops proposal track \u2014 same cognitive-science topic as the main meeting, not a core bullet."
   },
   "coling-iccl.org/COLING/2027/ARR_Commitment": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-18",
    "invitations": [
     {
@@ -15004,7 +15088,7 @@
    "why": "EACL demo track \u2014 demos are explicitly adjacent, never core."
   },
   "eacl.org/EACL/2027/INFW": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-23",
    "invitations": [
     {
@@ -15109,13 +15193,13 @@
    "why": "Pre-submission mentorship program \u2014 mentorship programs are explicitly adjacent in the profile."
   },
   "eacl.org/EACL/2027/SilkRoadNLP": {
-   "archived": true,
-   "first_seen": "2026-12-20",
+   "archived": false,
+   "first_seen": "2026-12-24",
    "invitations": [
     {
      "cdate": 1791324000000,
-     "duedate": 1797940740000,
-     "expdate": 1797942540000,
+     "duedate": 1798271940000,
+     "expdate": 1798273740000,
      "id": "eacl.org/EACL/2027/SilkRoadNLP/-/Submission",
      "kind": "Submission"
     }
@@ -16344,7 +16428,7 @@
    "invitations": [
     {
      "cdate": 1793491200000,
-     "duedate": 1798110000000,
+     "duedate": 1798243140000,
      "expdate": 1800059340000,
      "id": "mathai.club/MathAI/2027/Conference/-/Submission",
      "kind": "Submission"
