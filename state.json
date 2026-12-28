@@ -1,7 +1,7 @@
 {
  "backfill_date": "2026-08-16",
- "last_digest": "2026-12-21",
- "last_run": "2026-12-27T18:24:41.175500+00:00",
+ "last_digest": "2026-12-28",
+ "last_run": "2026-12-28T23:16:28.672968+00:00",
  "profile_hash": "f01f3e2ff8231e1303801c524d67178454951acca6ac7eae3b40862a70f544f1",
  "venues": {
   " NoDaLiDa/2027/ARR_Commitment": {
@@ -936,7 +936,9 @@
    ],
    "issue": 167,
    "prestige": 1,
-   "reminded": [],
+   "reminded": [
+    "T-7"
+   ],
    "subtitle": "MIRAI 2027",
    "title": "MIRAI: Mechanistic Interpretability for Robust AI Alignment",
    "verdict": "core",
@@ -2137,8 +2139,8 @@
    "invitations": [
     {
      "cdate": 1793491200000,
-     "duedate": 1799150340000,
-     "expdate": 1799152140000,
+     "duedate": 1799755140000,
+     "expdate": 1799756940000,
      "id": "ACM.org/TheWebConf/2027/Workshop/GreenWeb/-/Submission",
      "kind": "Submission"
     }
@@ -4702,7 +4704,8 @@
    "issue": 130,
    "prestige": 3,
    "reminded": [
-    "T-7"
+    "T-7",
+    "T-2"
    ],
    "subtitle": "IAAI Safety 2026",
    "title": "IAAI 2026 Safety Research Prize",
@@ -5136,6 +5139,27 @@
    "website": "https://beyond-the-judge.github.io/iclr2027/",
    "why": "Evaluating long-horizon and agentic AI systems is squarely the core agent-evaluation/oversight bullet (JUDGe/Evaluation-of-Interactive-Agents style), at an ICLR workshop."
   },
+  "ICLR.cc/2027/Workshop/CogInterp": {
+   "archived": false,
+   "first_seen": "2026-12-28",
+   "invitations": [
+    {
+     "cdate": 1798459200000,
+     "duedate": 1801569540000,
+     "expdate": 1801571340000,
+     "id": "ICLR.cc/2027/Workshop/CogInterp/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": 175,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "CogInterp at ICLR 2027",
+   "title": "Second Workshop on Interpreting Cognition in Deep Learning Models",
+   "verdict": "core",
+   "website": "https://coginterp.github.io/iclr2027/",
+   "why": "ICLR workshop on interpreting cognition/internals of deep learning models \u2014 squarely the interpretability-of-AI-systems core bullet."
+  },
   "ICLR.cc/2027/Workshop/EconEvals": {
    "archived": false,
    "first_seen": "2026-12-24",
@@ -5324,6 +5348,27 @@
    "verdict": "adjacent",
    "website": "https://spavle-iclr-2027.github.io/",
    "why": "ICLR workshop on spatial reasoning in vision/language/embodied AI \u2014 vision/embodied foundation-model topic, hits no core bullet, and being at a top venue isn't enough."
+  },
+  "ICLR.cc/2027/Workshop/TACoS": {
+   "archived": false,
+   "first_seen": "2026-12-28",
+   "invitations": [
+    {
+     "cdate": 1798459200000,
+     "duedate": 1801137540000,
+     "expdate": 1801139340000,
+     "id": "ICLR.cc/2027/Workshop/TACoS/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "ICLR 2027 TACoS Workshop",
+   "title": "ICLR 2027 Workshop on Trusting AI Co-Scientists in Experimental Life Sciences",
+   "verdict": "adjacent",
+   "website": "https://tacos-workshop.github.io/",
+   "why": "Trust in AI co-scientists for experimental life sciences is 'trustworthy X' with an application domain, not safety/eval of AI itself."
   },
   "ICLR.cc/2027/Workshop_Proposals": {
    "archived": true,
@@ -7266,8 +7311,8 @@
    "invitations": [
     {
      "cdate": 1790319780000,
-     "duedate": 1798470000000,
-     "expdate": 1798471800000,
+     "duedate": 1798556400000,
+     "expdate": 1798558200000,
      "id": "ISNN/2027/Symposium/-/Submission",
      "kind": "Submission"
     }
@@ -7406,6 +7451,27 @@
    "verdict": "no",
    "website": "https://hebergement.universite-paris-saclay.fr/jwoc/",
    "why": "Wireless/optical networking without ML."
+  },
+  "KDD.org/2027/AI4Sciences_Track_Cycle_2": {
+   "archived": false,
+   "first_seen": "2026-12-28",
+   "invitations": [
+    {
+     "cdate": 1798437540000,
+     "duedate": 1800359940000,
+     "expdate": 1800361740000,
+     "id": "KDD.org/2027/AI4Sciences_Track_Cycle_2/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "KDD 2027 AI4Sciences Track Cycle 2",
+   "title": "33rd SIGKDD Conference on Knowledge Discovery and Data Mining - AI for Sciences Track Cycle 2",
+   "verdict": "adjacent",
+   "website": "https://kdd2027.kdd.org/",
+   "why": "AI-for-sciences application track at KDD, which is not a listed flagship main track and hits no core bullet."
   },
   "KDD.org/2027/Applied_Data_Science_Track_Cycle_2": {
    "archived": false,
@@ -8209,13 +8275,13 @@
    "why": "Education track, not a main research track \u2014 tutorial/education tracks are adjacent."
   },
   "NeurIPS.cc/2026/Workshop/A2NetOps": {
-   "archived": true,
-   "first_seen": "2026-12-12",
+   "archived": false,
+   "first_seen": "2026-12-28",
    "invitations": [
     {
      "cdate": 1790312400000,
-     "duedate": 1797911940000,
-     "expdate": 1797913740000,
+     "duedate": 1798775940000,
+     "expdate": 1798777740000,
      "id": "NeurIPS.cc/2026/Workshop/A2NetOps/-/Submission",
      "kind": "Submission"
     }
@@ -11202,8 +11268,8 @@
    "invitations": [
     {
      "cdate": 1793898000000,
-     "duedate": 1799452740000,
-     "expdate": 1799454540000,
+     "duedate": 1799488740000,
+     "expdate": 1799490540000,
      "id": "Psychometric_Society.org/IMPS/2026/Proceedings/-/Submission",
      "kind": "Submission"
     }
@@ -12342,8 +12408,8 @@
    "invitations": [
     {
      "cdate": 1796904000000,
-     "duedate": 1801483140000,
-     "expdate": 1801484940000,
+     "duedate": 1802779140000,
+     "expdate": 1802780940000,
      "id": "WICL/2027/Workshop/-/Submission",
      "kind": "Submission"
     }
@@ -13379,6 +13445,48 @@
    "verdict": "adjacent",
    "website": "https://naacl27-srw.github.io/",
    "why": "Student research workshop, which the profile explicitly lists as adjacent regardless of host."
+  },
+  "aclweb.org/NAACL/2027/Workshop/AIRCom": {
+   "archived": false,
+   "first_seen": "2026-12-28",
+   "invitations": [
+    {
+     "cdate": 1798396200000,
+     "duedate": 1801915140000,
+     "expdate": 1801916940000,
+     "id": "aclweb.org/NAACL/2027/Workshop/AIRCom/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "AIRCom 2027",
+   "title": "AIRCom 2027: First Workshop on AI Rooted in Communities",
+   "verdict": "adjacent",
+   "website": "https://aircom2027.github.io/",
+   "why": "Community-rooted/participatory AI at NAACL is a societal-impact NLP workshop, not interpretability/alignment/agent-eval; unsure cases default to adjacent."
+  },
+  "aclweb.org/NAACL/2027/Workshop/AIRCom_ARR_Commitment": {
+   "archived": false,
+   "first_seen": "2026-12-28",
+   "invitations": [
+    {
+     "cdate": 1798396200000,
+     "duedate": 1804852740000,
+     "expdate": 1804854540000,
+     "id": "aclweb.org/NAACL/2027/Workshop/AIRCom_ARR_Commitment/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "AIRCom 2027",
+   "title": "AIRCom 2027: First Workshop on AI Rooted in Communities",
+   "verdict": "adjacent",
+   "website": "https://aircom2027.github.io/",
+   "why": "ARR-commitment track of the same community-rooted AI workshop, so it gets the workshop's adjacent verdict."
   },
   "aclweb.org/NAACL/2027/Workshop/BLP": {
    "archived": false,
@@ -15472,7 +15580,7 @@
    "why": "ARR-commitment track of CHOMPS; same LLM hallucination-evaluation topic gets the same verdict, and he has a live ARR submission to commit."
   },
   "eacl.org/EACL/2027/Workshop/Field_Matters": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-16",
    "invitations": [
     {
@@ -15561,8 +15669,8 @@
    "invitations": [
     {
      "cdate": 1792447200000,
-     "duedate": 1799319540000,
-     "expdate": 1799321340000,
+     "duedate": 1799409540000,
+     "expdate": 1799411340000,
      "id": "eacl.org/EACL/2027/Workshop/LoResLM/-/Submission",
      "kind": "Submission"
     }
@@ -15963,8 +16071,8 @@
    "invitations": [
     {
      "cdate": 1797807600000,
-     "duedate": 1830340740000,
-     "expdate": 1830342540000,
+     "duedate": 1801483140000,
+     "expdate": 1801484940000,
      "id": "humanrobotinteraction.org/HRI/2027/Workshop/TATR/-/Submission",
      "kind": "Submission"
     }
@@ -16105,7 +16213,7 @@
    "why": "Multi-agent-systems conference where agents are the setting; the profile explicitly lists AAMAS as adjacent."
   },
   "ifaamas.org/AAMAS/2027/Demo_Track": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-23",
    "invitations": [
     {
@@ -16231,7 +16339,7 @@
    "why": "Causal learning/reasoning in multiagent systems \u2014 agents are the setting, not LLM agent evaluation or interpretability."
   },
   "ifaamas.org/AAMAS/2027/Workshop/EMAS": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-18",
    "invitations": [
     {
