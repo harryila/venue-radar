@@ -1,7 +1,7 @@
 {
  "backfill_date": "2026-08-16",
  "last_digest": "2026-12-28",
- "last_run": "2026-12-29T20:41:53.142215+00:00",
+ "last_run": "2026-12-30T20:08:41.358878+00:00",
  "profile_hash": "f01f3e2ff8231e1303801c524d67178454951acca6ac7eae3b40862a70f544f1",
  "venues": {
   " NoDaLiDa/2027/ARR_Commitment": {
@@ -1695,8 +1695,8 @@
    "invitations": [
     {
      "cdate": 1797570000000,
-     "duedate": 1801828800000,
-     "expdate": 1801830600000,
+     "duedate": 1801396800000,
+     "expdate": 1801398600000,
      "id": "ACM.org/SIGIR/2027/Short_Papers_Track/-/Submission",
      "kind": "Submission"
     }
@@ -2160,8 +2160,8 @@
    "invitations": [
     {
      "cdate": 1793116800000,
-     "duedate": 1799150340000,
-     "expdate": 1799152140000,
+     "duedate": 1799755140000,
+     "expdate": 1799756940000,
      "id": "ACM.org/TheWebConf/2027/Workshop/HCRS/-/Submission",
      "kind": "Submission"
     }
@@ -4703,7 +4703,10 @@
    ],
    "issue": 130,
    "prestige": 3,
-   "reminded": [],
+   "reminded": [
+    "T-7",
+    "T-2"
+   ],
    "subtitle": "IAAI Safety 2026",
    "title": "IAAI 2026 Safety Research Prize",
    "verdict": "core",
@@ -5956,7 +5959,7 @@
    "why": "Organizer proposal call for an IEEE multimedia conference \u2014 ML-adjacent venue, not a safety/interp/agent-eval topic."
   },
   "IEEE.org/ICME/2027/Tutorial_Proposals": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-05",
    "invitations": [
     {
@@ -7069,7 +7072,7 @@
    "why": "Workshop-proposals call at a multimedia processing and retrieval conference \u2014 broad ML/IR, outside the core topics."
   },
   "IEEE.org/MiTA/2027/Conference": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-27",
    "invitations": [
     {
@@ -12229,7 +12232,7 @@
    "why": "Pure theoretical linguistics with no ML angle."
   },
   "TUplus/2027/Workshop": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-19",
    "invitations": [
     {
@@ -15034,7 +15037,9 @@
    ],
    "issue": 173,
    "prestige": 2,
-   "reminded": [],
+   "reminded": [
+    "T-7"
+   ],
    "subtitle": "TrustNLP 2027",
    "title": "Seventh Workshop on Trustworthy Natural Language Processing at COLING 2027",
    "verdict": "core",
@@ -15597,23 +15602,20 @@
    "why": "Hallucination/confabulation/overgeneration workshop is evaluation of LLM failure modes themselves, directly adjacent to his calibration and uncertainty work."
   },
   "eacl.org/EACL/2027/Workshop/CHOMPS_ARR_Commitment": {
-   "archived": true,
-   "first_seen": "2026-10-20",
+   "archived": false,
+   "first_seen": "2026-12-30",
    "invitations": [
     {
      "cdate": 1791842400000,
-     "duedate": 1797890400000,
-     "expdate": 1797892200000,
+     "duedate": 1800223200000,
+     "expdate": 1800225000000,
      "id": "eacl.org/EACL/2027/Workshop/CHOMPS_ARR_Commitment/-/Submission",
      "kind": "Submission"
     }
    ],
-   "issue": 146,
+   "issue": 177,
    "prestige": 1,
-   "reminded": [
-    "T-7",
-    "T-2"
-   ],
+   "reminded": [],
    "subtitle": "Second Workshop on CHOMPS @ EACL 2027 - ARR Commitment",
    "title": "Second Workshop on Confabulation, Hallucinations, & Overgeneration in Multilingual & Precision-critical Scenarios - EACL 2027 - ARR Commitment",
    "verdict": "core",
@@ -16619,7 +16621,7 @@
    "invitations": [
     {
      "cdate": 1793491200000,
-     "duedate": 1798675140000,
+     "duedate": 1798754400000,
      "expdate": 1800059340000,
      "id": "mathai.club/MathAI/2027/Conference/-/Submission",
      "kind": "Submission"
