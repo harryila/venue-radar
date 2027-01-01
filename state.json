@@ -1,7 +1,7 @@
 {
  "backfill_date": "2026-08-16",
  "last_digest": "2026-12-28",
- "last_run": "2026-12-31T20:28:13.049968+00:00",
+ "last_run": "2027-01-01T20:45:32.646510+00:00",
  "profile_hash": "f01f3e2ff8231e1303801c524d67178454951acca6ac7eae3b40862a70f544f1",
  "venues": {
   " NoDaLiDa/2027/ARR_Commitment": {
@@ -2659,7 +2659,7 @@
    "why": "ML applied to brain-computer interfaces \u2014 an application domain, not a core topic."
   },
   "AI4X.cc/2027/Conference": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-10-16",
    "invitations": [
     {
@@ -2932,7 +2932,7 @@
    "why": "Linguistics-flavored study of human judgments vs LLMs; the LLM-comparison angle keeps it adjacent rather than no."
   },
   "ARGAGE/2027/Conference_Abstracts": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-08-16",
    "invitations": [
     {
@@ -4393,13 +4393,13 @@
    "why": "Deliberative democracy and social choice from a philosophy/political-science project, with no ML or AI-systems focus."
   },
   "ERCOFTAC.org/2027/Workshop/ml4fluids": {
-   "archived": true,
-   "first_seen": "2026-11-20",
+   "archived": false,
+   "first_seen": "2027-01-01",
    "invitations": [
     {
      "cdate": 1795129200000,
-     "duedate": 1798714800000,
-     "expdate": 1798716600000,
+     "duedate": 1800010800000,
+     "expdate": 1800012600000,
      "id": "ERCOFTAC.org/2027/Workshop/ml4fluids/-/Submission",
      "kind": "Submission"
     }
@@ -4753,7 +4753,7 @@
    "why": "Science of cybersecurity symposium \u2014 systems/security without an ML-methods focus, not safety or evaluation of AI systems themselves."
   },
   "IAAI.org.il/2027/Safety_Research_Prize": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-09-09",
    "invitations": [
     {
@@ -5159,6 +5159,27 @@
    "verdict": "adjacent",
    "website": "https://sites.google.com/view/iclr2027-agentic-finance/home",
    "why": "Applied agent workshop where finance is the setting, not evaluation/oversight of agent behavior itself."
+  },
+  "ICLR.cc/2027/Workshop/BAG": {
+   "archived": false,
+   "first_seen": "2027-01-01",
+   "invitations": [
+    {
+     "cdate": 1798790400000,
+     "duedate": 1801598340000,
+     "expdate": 1801600140000,
+     "id": "ICLR.cc/2027/Workshop/BAG/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "BAG 2027",
+   "title": "Barbarians at the Gate (BAG): AI for system design and autonomous optimization",
+   "verdict": "adjacent",
+   "website": "https://bauplanlabs.github.io/BAG-workshop/",
+   "why": "AI for system design/autonomous optimization is an applied systems topic, not a core bullet, despite the ICLR host."
   },
   "ICLR.cc/2027/Workshop/BEAM": {
    "archived": false,
@@ -7578,6 +7599,27 @@
    "website": "https://kdd2027.kdd.org/",
    "why": "Applied/industry data-science track at KDD \u2014 industry tracks and data-infrastructure topics are explicitly adjacent, and KDD is not in the core main-track list."
   },
+  "KDD.org/2027/Blue_Sky_Ideas_Track": {
+   "archived": false,
+   "first_seen": "2027-01-01",
+   "invitations": [
+    {
+     "cdate": 1798790400000,
+     "duedate": 1802779140000,
+     "expdate": 1802780940000,
+     "id": "KDD.org/2027/Blue_Sky_Ideas_Track/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "SIGKDD 2027 Blue Sky Ideas Track",
+   "title": "33rd SIGKDD Conference on Knowledge Discovery and Data Mining, 2026 - Blue Sky Ideas Track",
+   "verdict": "adjacent",
+   "website": "https://kdd2027.kdd.org/",
+   "why": "General data-mining vision track; KDD is not in his flagship main-track list and the topic hits no core bullet."
+  },
   "KDD.org/2027/Datasets_and_Benchmarks_Track_Cycle_2": {
    "archived": false,
    "first_seen": "2026-12-12",
@@ -7766,6 +7808,27 @@
    "verdict": "adjacent",
    "website": "https://p1-learning-control.github.io/LOCO2026/",
    "why": "Learning-and-optimal-control ML workshop, outside the alignment/interp/agent-eval core bullets."
+  },
+  "LingCologne/2027/Conference": {
+   "archived": false,
+   "first_seen": "2027-01-01",
+   "invitations": [
+    {
+     "cdate": 1798758000000,
+     "duedate": 1805065140000,
+     "expdate": 1805066940000,
+     "id": "LingCologne/2027/Conference/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "LingCologne 2027",
+   "title": "LingCologne 2027 \u2013 Coordination in Interaction",
+   "verdict": "no",
+   "website": "https://lingcologne.uni-koeln.de/",
+   "why": "Pure linguistics conference on coordination in interaction, no ML angle."
   },
   "MBZUAI.ac.ae/Fall_2026/CBIO7401": {
    "archived": true,
@@ -8359,7 +8422,7 @@
    "why": "Education track, not a main research track \u2014 tutorial/education tracks are adjacent."
   },
   "NeurIPS.cc/2026/Workshop/A2NetOps": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-12-28",
    "invitations": [
     {
@@ -11493,6 +11556,27 @@
    "website": "http://www.sepln.org/la-revista/informacion-para-autores",
    "why": "Spanish NLP society journal issue \u2014 regional NLP venue, general NLP topic."
   },
+  "SFU.ca/Spring_2027/CMPT105W": {
+   "archived": false,
+   "first_seen": "2027-01-01",
+   "invitations": [
+    {
+     "cdate": 1798786800000,
+     "duedate": 1803790800000,
+     "expdate": 1803792600000,
+     "id": "SFU.ca/Spring_2027/CMPT105W/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "CMPT105W Spring27",
+   "title": "Social Issues and Communication Strategies in Computing Science: Course Project",
+   "verdict": "no",
+   "website": "https://www.sfu.ca/outlines.html?2027/spring/cmpt/105w/d100",
+   "why": "A university course-project venue, not a research venue in his fields."
+  },
   "SIGARAB.org/ArabicNLP/2026/AISA-ArabicFC_Shared_Task": {
    "archived": true,
    "first_seen": "2026-08-16",
@@ -12231,6 +12315,27 @@
    "website": "https://www.swisstext.org/",
    "why": "Regional/national text-analytics conference, general NLP rather than any core topic."
   },
+  "SyntaxFest/2027/Conference": {
+   "archived": false,
+   "first_seen": "2027-01-01",
+   "invitations": [
+    {
+     "cdate": 1798758000000,
+     "duedate": 1808481540000,
+     "expdate": 1808483340000,
+     "id": "SyntaxFest/2027/Conference/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "SyntaxFest 2027",
+   "title": "SyntaxFest 2027",
+   "verdict": "no",
+   "website": "https://syntaxfest.github.io/syntaxfest27/",
+   "why": "Syntax/treebank linguistics (morphosyntax territory), explicitly on the no list."
+  },
   "TAAI.org/2026/Conference": {
    "archived": true,
    "first_seen": "2026-08-16",
@@ -12487,7 +12592,7 @@
    "why": "Pure formal linguistics (Altaic morphosyntax), explicitly on the no list."
   },
   "WCMNM/2027/Conference": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-11-11",
    "invitations": [
     {
@@ -13125,6 +13230,48 @@
    "website": "https://lotus.kuee.kyoto-u.ac.jp/WAT/WAT2026/",
    "why": "Shared-task system-description track inherits the MT workshop's adjacent verdict."
   },
+  "aclweb.org/ACL/2027/Workshop/AKBC": {
+   "archived": false,
+   "first_seen": "2027-01-01",
+   "invitations": [
+    {
+     "cdate": 1798758000000,
+     "duedate": 1808222340000,
+     "expdate": 1808224140000,
+     "id": "aclweb.org/ACL/2027/Workshop/AKBC/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "AKBC 2027",
+   "title": "Workshop on Automated Knowledge Base Construction 2027",
+   "verdict": "adjacent",
+   "website": "https://www.akbc.ws/2027/",
+   "why": "Knowledge-base construction is general NLP/knowledge work, not alignment/interp/eval of AI systems."
+  },
+  "aclweb.org/ACL/2027/Workshop/AKBC_ARR_Commitment": {
+   "archived": false,
+   "first_seen": "2027-01-01",
+   "invitations": [
+    {
+     "cdate": 1798758000000,
+     "duedate": 1808308740000,
+     "expdate": 1808310540000,
+     "id": "aclweb.org/ACL/2027/Workshop/AKBC_ARR_Commitment/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "AKBC 2027",
+   "title": "Workshop on Automated Knowledge Base Construction 2027",
+   "verdict": "adjacent",
+   "website": "https://www.akbc.ws/2027/",
+   "why": "ARR-commitment track of AKBC; same KB-construction topic, same adjacent verdict."
+  },
   "aclweb.org/ACL/2027/Workshop/AKBC_Shared_Task": {
    "archived": false,
    "first_seen": "2026-12-08",
@@ -13314,6 +13461,27 @@
    "website": "https://paracl.org/",
    "why": "ARR-commitment track of ParaCL, same adjacent verdict as the paralinguistics workshop topic."
   },
+  "aclweb.org/ACL/2027/Workshop/PrivateNLP": {
+   "archived": false,
+   "first_seen": "2027-01-01",
+   "invitations": [
+    {
+     "cdate": 1798779600000,
+     "duedate": 1810357200000,
+     "expdate": 1810359000000,
+     "id": "aclweb.org/ACL/2027/Workshop/PrivateNLP/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "PrivateNLP 2027",
+   "title": "Eighth Workshop on Privacy in Natural Language Processing",
+   "verdict": "adjacent",
+   "website": "https://openreview.net/group?id=aclweb.org/ACL/2027/Workshop/PrivateNLP",
+   "why": "Privacy in NLP is trustworthy-ML flavored but not the alignment/safety/interp/eval-of-AI-systems bullet."
+  },
   "aclweb.org/ACL/2027/Workshop/SIGTURK": {
    "archived": false,
    "first_seen": "2026-12-11",
@@ -13355,6 +13523,48 @@
    "verdict": "adjacent",
    "website": "https://sigturk.github.io/workshops/2027/",
    "why": "ARR-commitment track of the same Turkic-language NLP workshop, so it inherits the adjacent verdict."
+  },
+  "aclweb.org/ACL/2027/Workshop/XAI4Who": {
+   "archived": false,
+   "first_seen": "2027-01-01",
+   "invitations": [
+    {
+     "cdate": 1798804800000,
+     "duedate": 1805673600000,
+     "expdate": 1805675400000,
+     "id": "aclweb.org/ACL/2027/Workshop/XAI4Who/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": 180,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "XAI4Who",
+   "title": "First workshop on Audience-Aware Explainability for Language Technologies",
+   "verdict": "core",
+   "website": "https://xai4who.github.io/",
+   "why": "Explainability of language technologies is interpretability of AI systems themselves (BlackboxNLP-style), at an ACL workshop."
+  },
+  "aclweb.org/ACL/2027/Workshop/XAI4Who_ARR_Commitment": {
+   "archived": false,
+   "first_seen": "2027-01-01",
+   "invitations": [
+    {
+     "cdate": 1798804800000,
+     "duedate": 1806328800000,
+     "expdate": 1806330600000,
+     "id": "aclweb.org/ACL/2027/Workshop/XAI4Who_ARR_Commitment/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": 181,
+   "prestige": 1,
+   "reminded": [],
+   "subtitle": "XAI4Who",
+   "title": "First Workshop on Audience-Aware Explainability for Language Technologies",
+   "verdict": "core",
+   "website": "https://xai4who.github.io/",
+   "why": "ARR-commitment track of XAI4Who, an interp-topic workshop \u2014 exactly the live ARR option his profile flags."
   },
   "aclweb.org/ACL/ARR/2026/October": {
    "archived": true,
@@ -14582,6 +14792,27 @@
    "website": "http://sc.cipsc.org.cn/mt/conference/2026/docs/tech-eval",
    "why": "Machine-translation shared task at a national conference \u2014 shared tasks are adjacent unless about calibration/eval/interp of LLMs."
   },
+  "cnrs.fr/IC/2027/Conference": {
+   "archived": false,
+   "first_seen": "2027-01-01",
+   "invitations": [
+    {
+     "cdate": 1798758000000,
+     "duedate": 1803250800000,
+     "expdate": 1803252600000,
+     "id": "cnrs.fr/IC/2027/Conference/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "IC 2027",
+   "title": "38\u00e8mes journ\u00e9es francophones d\u2019Ing\u00e9nierie des Connaissances",
+   "verdict": "adjacent",
+   "website": "https://pfia2027.lirmm.fr/IC.html",
+   "why": "Francophone national knowledge-engineering conference \u2014 regional AI venue, not a core topic."
+  },
   "cognitivesciencesociety.org/CogSci/2027/Symposia": {
    "archived": false,
    "first_seen": "2026-11-20",
@@ -15213,6 +15444,48 @@
    "verdict": "adjacent",
    "website": "https://workshop-wassa.github.io/",
    "why": "ARR-commitment track of WASSA \u2014 same sentiment-analysis topic, same adjacent verdict."
+  },
+  "coling-iccl.org/COLING/2027/Workshop/WLCD": {
+   "archived": false,
+   "first_seen": "2027-01-01",
+   "invitations": [
+    {
+     "cdate": 1798801200000,
+     "duedate": 1802779140000,
+     "expdate": 1802780940000,
+     "id": "coling-iccl.org/COLING/2027/Workshop/WLCD/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": 178,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "WLCD 2027",
+   "title": "The First Workshop on What LLMs Can(not) Do",
+   "verdict": "core",
+   "website": "https://what-llms-can-not-do.org",
+   "why": "Probing what LLMs can and cannot do is evaluation of AI systems themselves (JUDGe-style eval workshop)."
+  },
+  "coling-iccl.org/COLING/2027/Workshop/WLCD_ARR_Commitment": {
+   "archived": false,
+   "first_seen": "2027-01-01",
+   "invitations": [
+    {
+     "cdate": 1798801200000,
+     "duedate": 1802779140000,
+     "expdate": 1802780940000,
+     "id": "coling-iccl.org/COLING/2027/Workshop/WLCD_ARR_Commitment/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": 179,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "WLCD 2027 ARR Commitment",
+   "title": "The First Workshop on What LLMs Can(not) Do - ARR Commitment",
+   "verdict": "core",
+   "website": "https://what-llms-can-not-do.org",
+   "why": "ARR-commitment track of WLCD; same LLM-capability-evaluation topic, same core verdict."
   },
   "computerrobotvision.org/CRV/2027/Conference": {
    "archived": false,
@@ -16192,6 +16465,27 @@
    "website": "https://sites.google.com/view/dcp-hri/",
    "why": "HRI interaction-design workshop is pure HCI/robotics design with no foundation-model or ML-methods angle."
   },
+  "humanrobotinteraction.org/HRI/2027/Workshop/Growing_up_With_Robots": {
+   "archived": false,
+   "first_seen": "2027-01-01",
+   "invitations": [
+    {
+     "cdate": 1798790340000,
+     "duedate": 1801555140000,
+     "expdate": 1801556940000,
+     "id": "humanrobotinteraction.org/HRI/2027/Workshop/Growing_up_With_Robots/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 2,
+   "reminded": [],
+   "subtitle": "Growing up With Robots Workshop",
+   "title": "Growing Up With Robots: Bridging Disciplines for Responsible Child-Robot Interaction in the Age of Generative AI Workshop",
+   "verdict": "adjacent",
+   "website": "https://growingupwithrobots.github.io/",
+   "why": "Responsible child-robot interaction is 'safe X' in an application domain (per the child-safety example), robotics with a genAI angle."
+  },
   "humanrobotinteraction.org/HRI/2027/Workshop/TATR": {
    "archived": false,
    "first_seen": "2026-12-21",
@@ -16573,6 +16867,27 @@
    "website": "https://clear-ws.github.io/2026/",
    "why": "Engineering and evaluating transparency of AI systems themselves \u2014 the interpretability/oversight/evaluation core bullet, at a reputable host (IJCAI-ECAI)."
   },
+  "illinois.edu/UIUC/2027/CSLSC": {
+   "archived": false,
+   "first_seen": "2027-01-01",
+   "invitations": [
+    {
+     "cdate": 1798804800000,
+     "duedate": 1803988740000,
+     "expdate": 1803990540000,
+     "id": "illinois.edu/UIUC/2027/CSLSC/-/Submission",
+     "kind": "Submission"
+    }
+   ],
+   "issue": null,
+   "prestige": 3,
+   "reminded": [],
+   "subtitle": "CSLSC 2027",
+   "title": "Coordinated Science Laboratory Student Conference 2027",
+   "verdict": "adjacent",
+   "website": "https://studentconference.csl.illinois.edu/",
+   "why": "General-purpose single-university student conference spanning CS/engineering incl. ML \u2014 low-signal but not clearly outside his fields."
+  },
   "imstat.org/IMS/2026/FSML": {
    "archived": true,
    "first_seen": "2026-08-16",
@@ -16658,7 +16973,7 @@
    "why": "University course submission portal, not a research venue."
   },
   "majancollege.edu.om/Majan_College/2026/Advancing_Sustainable_Futures": {
-   "archived": false,
+   "archived": true,
    "first_seen": "2026-08-22",
    "invitations": [
     {
@@ -16705,7 +17020,7 @@
    "invitations": [
     {
      "cdate": 1793491200000,
-     "duedate": 1798801200000,
+     "duedate": 1799020740000,
      "expdate": 1800059340000,
      "id": "mathai.club/MathAI/2027/Conference/-/Submission",
      "kind": "Submission"
